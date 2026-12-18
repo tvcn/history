@@ -1,0 +1,709 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>TVCN Image History</title>
+  <id>https://his.tvcn.org/en/</id>
+  <link href="https://his.tvcn.org/en/feed.xml" rel="self"/>
+  <link href="https://his.tvcn.org/en/"/>
+  <updated>2026-12-18T00:00:00+08:00</updated>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>From cel to digital paint: 3 shifts in animation production</title>
+    <id>https://his.tvcn.org/en/article/history-cel-to-digital/</id>
+    <link href="https://his.tvcn.org/en/article/history-cel-to-digital/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A production-workflow view of three eras, cel, scan-and-paint and fully digital, showing how each changed layering, checking and delivery.</summary>
+  </entry>
+  <entry>
+    <title>Stop-motion evolution: from frame-by-frame posing to digital compositing</title>
+    <id>https://his.tvcn.org/en/article/history-stop-motion-evolution/</id>
+    <link href="https://his.tvcn.org/en/article/history-stop-motion-evolution/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Three technical stages of stop-motion: manual frame posing, mechanical and electronic control, and digital capture and compositing, and how each shaped frame rate and checks.</summary>
+  </entry>
+  <entry>
+    <title>AI animation style and rights boundaries: 3 evidence layers before delivery</title>
+    <id>https://his.tvcn.org/en/article/literacy-ai-animation-rights/</id>
+    <link href="https://his.tvcn.org/en/article/literacy-ai-animation-rights/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Check style and rights in an AI animation project with three evidence layers: input assets, tool terms and output similarity, so style reference is not mistaken for commercial clearance.</summary>
+  </entry>
+  <entry>
+    <title>Spotting exaggeration in animation demos: 3 questions for visual claims</title>
+    <id>https://his.tvcn.org/en/article/literacy-animation-claim/</id>
+    <link href="https://his.tvcn.org/en/article/literacy-animation-claim/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>When an animation demo promises professional results in 3 seconds or one-click cinematic output, use three questions to check image source, time span and failure examples.</summary>
+  </entry>
+  <entry>
+    <title>10-day archive documentary learning path</title>
+    <id>https://his.tvcn.org/en/article/path-archive-doc/</id>
+    <link href="https://his.tvcn.org/en/article/path-archive-doc/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A ten-day route to a 3-minute archive documentary with one computer and public archive footage: topic, rights, narration, rough cut and delivery.</summary>
+  </entry>
+  <entry>
+    <title>7-day compliance path for a campus media project</title>
+    <id>https://his.tvcn.org/en/article/path-media-project/</id>
+    <link href="https://his.tvcn.org/en/article/path-media-project/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A seven-day route through four compliance gates for a campus media project: story verification, location and likeness releases, music rights and pre-publication review, one file per gate.</summary>
+  </entry>
+  <entry>
+    <title>AI-generated shots in ads: a three-check label and rights trail</title>
+    <id>https://his.tvcn.org/en/article/context-ai-label-workflow/</id>
+    <link href="https://his.tvcn.org/en/article/context-ai-label-workflow/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Using AI-generated shots in advertising requires three pre-launch checks: on-screen synthetic disclosure, training and style-source rights, and platform AI label fields, with one asset note and prompt log kept per export.</summary>
+  </entry>
+  <entry>
+    <title>Project archive retention: how long to keep originals, projects and masters</title>
+    <id>https://his.tvcn.org/en/article/context-archive-retention/</id>
+    <link href="https://his.tvcn.org/en/article/context-archive-retention/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Set archive retention by purpose: masters and rights files follow the contract term, project files three years, raw footage per client agreement or one year; confirm deletion or extension 30 days before expiry instead of keeping forever.</summary>
+  </entry>
+  <entry>
+    <title>Revision clauses: writing two rounds of edits so scope stays clear</title>
+    <id>https://his.tvcn.org/en/article/context-contract-revisions/</id>
+    <link href="https://his.tvcn.org/en/article/context-contract-revisions/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Revision disputes usually come from unwritten scope: the contract should define two revision rounds, consolidate each round into one feedback sheet, price extra work hourly or per round, and set a silent-approval deadline.</summary>
+  </entry>
+  <entry>
+    <title>Crowdfunding film rewards and rights: whether backers get a copy or a credit</title>
+    <id>https://his.tvcn.org/en/article/context-crowdfunding-rights/</id>
+    <link href="https://his.tvcn.org/en/article/context-crowdfunding-rights/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Crowdfunding rewards should name three categories: a digital viewing link, an end-credit mention or credit and physical merchandise; copyright stays with the producers and backers do not automatically get commercial rights or revenue share.</summary>
+  </entry>
+  <entry>
+    <title>Personal data in footage: masking plates, door numbers and screens</title>
+    <id>https://his.tvcn.org/en/article/context-data-privacy-footage/</id>
+    <link href="https://his.tvcn.org/en/article/context-data-privacy-footage/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Minimise personal data in public cuts: plates, door numbers, access screens and bystander faces are masked or kept out of frame by default, with a documented reason and retention term if one must stay.</summary>
+  </entry>
+  <entry>
+    <title>Fact-checking news video: four time and source anchors before publishing</title>
+    <id>https://his.tvcn.org/en/article/context-fact-check-video/</id>
+    <link href="https://his.tvcn.org/en/article/context-fact-check-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Before publishing news video, check four anchors: when the footage was shot, where, who is identified and the original source, with one traceable link or original file for each rather than a reposted screenshot.</summary>
+  </entry>
+  <entry>
+    <title>Commercial font licensing: the cost of the wrong title font</title>
+    <id>https://his.tvcn.org/en/article/context-font-license-video/</id>
+    <link href="https://his.tvcn.org/en/article/context-font-license-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Before using a commercial font in titles, check four licence dimensions: licensee, platforms, term and embedding; a free personal licence does not cover commercial video, so switch to an open commercial-use font when unsure.</summary>
+  </entry>
+  <entry>
+    <title>Influencer disclosure: three ad labels for short video</title>
+    <id>https://his.tvcn.org/en/article/context-influencer-disclosure/</id>
+    <link href="https://his.tvcn.org/en/article/context-influencer-disclosure/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Sponsored short video must make the commercial relationship obvious at a glance: use at least two of three signals, spoken disclosure, on-screen label or platform ad tag, placed at the start or throughout, never buried at the end of the caption.</summary>
+  </entry>
+  <entry>
+    <title>Production gear insurance: three common exclusions and how to avoid them</title>
+    <id>https://his.tvcn.org/en/article/context-insurance-coverage/</id>
+    <link href="https://his.tvcn.org/en/article/context-insurance-coverage/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Gear insurance does not cover everything: theft from unattended kit, water damage from misuse and loss outside the covered territory are common exclusions, so check the schedule, add anti-theft steps and keep usage records.</summary>
+  </entry>
+  <entry>
+    <title>Street shooting and location permits: three site types and their written consent level</title>
+    <id>https://his.tvcn.org/en/article/context-location-permit-guerilla/</id>
+    <link href="https://his.tvcn.org/en/article/context-location-permit-guerilla/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Street shooting is not a free pass: public streets, commercial premises and private homes need notice, location release or written owner consent respectively, while drones and road closures need separate authority approval.</summary>
+  </entry>
+  <entry>
+    <title>Minors on camera: five fields every guardian consent needs</title>
+    <id>https://his.tvcn.org/en/article/context-model-release-minor/</id>
+    <link href="https://his.tvcn.org/en/article/context-model-release-minor/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>For a minor on camera, the guardian consent must state five fields: what is filmed, how it is used, territory, term and how consent is withdrawn, plus guardian identity and signature date, or do not roll.</summary>
+  </entry>
+  <entry>
+    <title>Music buyouts and sync rights: telling three licence scopes apart</title>
+    <id>https://his.tvcn.org/en/article/context-music-sync-buyout/</id>
+    <link href="https://his.tvcn.org/en/article/context-music-sync-buyout/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Music licensing has three layers: the recording, the composition and the sync right; a buyout usually covers only one layer, while media, edits, territory and term still need to be written into the contract.</summary>
+  </entry>
+  <entry>
+    <title>Trademarks in frame: three treatments that stay lawful and honest</title>
+    <id>https://his.tvcn.org/en/article/context-trademark-background/</id>
+    <link href="https://his.tvcn.org/en/article/context-trademark-background/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Background trademarks have three treatments: move the camera to avoid unrelated brands, keep must-show marks unaltered and never disparage them, and blur or get written permission when an ad might imply endorsement; do not casually paint logos out.</summary>
+  </entry>
+  <entry>
+    <title>Archive Ethics: Restoration, Alteration, Credit</title>
+    <id>https://his.tvcn.org/en/article/deep-archive-ethics/</id>
+    <link href="https://his.tvcn.org/en/article/deep-archive-ethics/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Archives are not neutral material. Restoration, alteration and credit all rewrite history; keep the original, the scope and the permission record.</summary>
+  </entry>
+  <entry>
+    <title>Platform History: From Channels to Feeds</title>
+    <id>https://his.tvcn.org/en/article/deep-platform-history/</id>
+    <link href="https://his.tvcn.org/en/article/deep-platform-history/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Platforms are not neutral containers. From channels to feeds, the entry, attention and duration changed, and so did the grammar of images.</summary>
+  </entry>
+  <entry>
+    <title>AI compliance: labelling, deepfakes, data</title>
+    <id>https://his.tvcn.org/en/article/deep-ai-regulation/</id>
+    <link href="https://his.tvcn.org/en/article/deep-ai-regulation/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>AI compliance is not one disclaimer; labelling, deepfakes and data provenance must pass together.</summary>
+  </entry>
+  <entry>
+    <title>Copyright chain: copyright, contract, music</title>
+    <id>https://his.tvcn.org/en/article/deep-copyright-chain/</id>
+    <link href="https://his.tvcn.org/en/article/deep-copyright-chain/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Copyright is not a line saying cleared; copyright, contract and music licence must match use, term and territory.</summary>
+  </entry>
+  <entry>
+    <title>Image history: 1839, 1895, photography</title>
+    <id>https://his.tvcn.org/en/article/deep-image-history/</id>
+    <link href="https://his.tvcn.org/en/article/deep-image-history/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Image history is not a year list; 1839, 1895 and photography together show how recording became narrative.</summary>
+  </entry>
+  <entry>
+    <title>Media literacy: literacy, sources, algorithms</title>
+    <id>https://his.tvcn.org/en/article/deep-media-literacy/</id>
+    <link href="https://his.tvcn.org/en/article/deep-media-literacy/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Media literacy is not do not trust the internet; sources, algorithms and emotional triggers become checks.</summary>
+  </entry>
+  <entry>
+    <title>Animation History: From Cels to 3D</title>
+    <id>https://his.tvcn.org/en/article/animation-history/</id>
+    <link href="https://his.tvcn.org/en/article/animation-history/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Explain changes in animation tools through a timeline, source types and production migration, then practise key poses and spacing with a 48-frame ball drop, including decisions, seven failure fixes and a source record.</summary>
+  </entry>
+  <entry>
+    <title>1895: Turn Film History into a Production Check</title>
+    <id>https://his.tvcn.org/en/article/1895/</id>
+    <link href="https://his.tvcn.org/en/article/1895/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Use a timeline, source types and a production-migration table to judge what changed in 1895, then turn fixed framing, complete action and the viewing setting into executable choices.</summary>
+  </entry>
+  <entry>
+    <title>From Daguerreotype to Phone: Five Turns in Photography</title>
+    <id>https://his.tvcn.org/en/article/photo-history/</id>
+    <link href="https://his.tvcn.org/en/article/photo-history/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>In 1839 you sat still for dozens of seconds. In 1888 Kodak handed the camera to ordinary people. In 1975 a sensor turned light into a file. In 2007 the phone made photographing the default.</summary>
+  </entry>
+  <entry>
+    <title>AI Content Labels: Technical Marks, Platform Disclosure and Regional Law</title>
+    <id>https://his.tvcn.org/en/article/ai-label-law/</id>
+    <link href="https://his.tvcn.org/en/article/ai-label-law/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Check file-level technical marks, audience-visible labels and platform declarations separately; assess China mainland and EU rules independently rather than globalizing either one.</summary>
+  </entry>
+  <entry>
+    <title>Contract Scope: Price the &quot;One More Revision&quot; Before It Happens</title>
+    <id>https://his.tvcn.org/en/article/contract-scope/</id>
+    <link href="https://his.tvcn.org/en/article/contract-scope/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>The most common film contract dispute is not payment; it is scope. Unclear deliverables, revisions, rights, acceptance, and termination become unpaid overtime.</summary>
+  </entry>
+  <entry>
+    <title>Equipment and Production Insurance: Check the Policy, Do Not Guess Payout</title>
+    <id>https://his.tvcn.org/en/article/insurance-equipment/</id>
+    <link href="https://his.tvcn.org/en/article/insurance-equipment/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Reconcile policy fields, exclusions, equipment value and claim records; send gaps to the broker or insurer instead of treating a policy name as a payout promise.</summary>
+  </entry>
+  <entry>
+    <title>Cross-border Production Invoices and Tax: Contract, Invoice, Withholding</title>
+    <id>https://his.tvcn.org/en/article/invoice-tax-cross-border/</id>
+    <link href="https://his.tvcn.org/en/article/invoice-tax-cross-border/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Cross-border projects stall on &quot;invoices&quot;: a proforma invoice is not a tax invoice. Place of service, receiving entity, permanent establishment, and withholding decide the tax. Confirm the path before quoting.</summary>
+  </entry>
+  <entry>
+    <title>Music Licensing: Sync, Performance, and Platform Libraries</title>
+    <id>https://his.tvcn.org/en/article/music-license/</id>
+    <link href="https://his.tvcn.org/en/article/music-license/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>&quot;I bought the song&quot; does not mean &quot;I can use it commercially.&quot; Film projects must separate sync (recording into the film), performance (public playback), mechanical (copying audio), and master rights.</summary>
+  </entry>
+  <entry>
+    <title>Likeness, Location, and Minors: What a Release Must Say</title>
+    <id>https://his.tvcn.org/en/article/portrait-rights/</id>
+    <link href="https://his.tvcn.org/en/article/portrait-rights/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Consent to be filmed is not consent to be used commercially. Likeness, property, guardian consent for minors, and AI face/voice synthesis are four different clearances; a &quot;consent to shoot&quot; note will not save a paid ad.</summary>
+  </entry>
+  <entry>
+    <title>Media Literacy: Five Questions for Any Video</title>
+    <id>https://his.tvcn.org/en/article/media-literacy/</id>
+    <link href="https://his.tvcn.org/en/article/media-literacy/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Check provenance, evidence, emotional framing and the repost chain separately; limit what can be stated before deciding to use, disclose or pause sharing.</summary>
+  </entry>
+  <entry>
+    <title>Rights Check: Put Territory, Dates and Evidence into the Release Decision</title>
+    <id>https://his.tvcn.org/en/article/copyright/</id>
+    <link href="https://his.tvcn.org/en/article/copyright/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Using mainland China as the example jurisdiction, check footage, music, fonts, likeness, location and AI involvement against territory, effective date, use, term and disclosure. This is a working checklist, not legal advice.</summary>
+  </entry>
+  <entry>
+    <title>Screen Size and Viewing Distance: Calculate Before Framing</title>
+    <id>https://his.tvcn.org/en/article/screen-size/</id>
+    <link href="https://his.tvcn.org/en/article/screen-size/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Calculate subject angle and UI crop risk from pixel density, physical dimensions, viewing distance and visible area; neither size nor PPI equals picture quality.</summary>
+  </entry>
+  <entry>
+    <title>Pre-release copyright and rights self-check: 12 items to clear</title>
+    <id>https://his.tvcn.org/en/article/tool-release-check/</id>
+    <link href="https://his.tvcn.org/en/article/tool-release-check/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Split pre-release checks into 12 items covering likeness, location, music, fonts, assets, subtitles and AI disclosure, each with evidence before clicking publish.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: 4 releases and archive handoff for a community oral-history short</title>
+    <id>https://his.tvcn.org/en/article/case-community-oral-history/</id>
+    <link href="https://his.tvcn.org/en/article/case-community-oral-history/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Teaching composite: a two-day oral-history short with three community elders, covering four releases and handing footage, subtitles and archive numbers to a library.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: budget and rights ledger for a crowdfunded documentary short</title>
+    <id>https://his.tvcn.org/en/article/case-crowdfunded-doc/</id>
+    <link href="https://his.tvcn.org/en/article/case-crowdfunded-doc/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Teaching composite: an 8-minute documentary short on a CNY 100,000 crowdfunding budget, listing five expense lines and four rights categories and checking the contingency share.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: a 3-source verification flow for a 60-second news short</title>
+    <id>https://his.tvcn.org/en/article/case-news-verify-video/</id>
+    <link href="https://his.tvcn.org/en/article/case-news-verify-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Teaching composite: how a 60-second news short runs 3-source cross-checks and 2 time-place comparisons in 90 minutes, and cuts unverified footage.</summary>
+  </entry>
+  <entry>
+    <title>Community Oral History Capture and Archiving Review</title>
+    <id>https://his.tvcn.org/en/article/case-oral-history-archive/</id>
+    <link href="https://his.tvcn.org/en/article/case-oral-history-archive/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>17000 CNY over five days with three people: six elders record 90 minutes of oral history, delivered with timecoded transcripts, consent forms and a searchable archive pack.</summary>
+  </entry>
+  <entry>
+    <title>16mm: Cinema Left the Theater</title>
+    <id>https://his.tvcn.org/en/article/16mm/</id>
+    <link href="https://his.tvcn.org/en/article/16mm/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>16mm made cameras light and cheap, taking cinema into classrooms, factories,</summary>
+  </entry>
+  <entry>
+    <title>AI Video Prehistory: From Automatic Processing to Traceable Generation</title>
+    <id>https://his.tvcn.org/en/article/ai-video-history/</id>
+    <link href="https://his.tvcn.org/en/article/ai-video-history/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Use a branching timeline and production-migration table to separate processing, compositing and generation, record models, prompts, references and human control points, then choose a method shot by shot.</summary>
+  </entry>
+  <entry>
+    <title>Camera Obscura: The Image Learned to Stand Upside Down</title>
+    <id>https://his.tvcn.org/en/article/camera-obscura/</id>
+    <link href="https://his.tvcn.org/en/article/camera-obscura/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>The camera obscura already knew light could form an image; what changed was</summary>
+  </entry>
+  <entry>
+    <title>Digital Cinema: Film Left the Projector</title>
+    <id>https://his.tvcn.org/en/article/digital-cinema/</id>
+    <link href="https://his.tvcn.org/en/article/digital-cinema/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Digital cinema removed film from projection; theaters began running from</summary>
+  </entry>
+  <entry>
+    <title>DSLR Video: The Cinematic Look Went Downmarket</title>
+    <id>https://his.tvcn.org/en/article/dslr-video/</id>
+    <link href="https://his.tvcn.org/en/article/dslr-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>DSLR video put big sensors and interchangeable lenses in ordinary hands;</summary>
+  </entry>
+  <entry>
+    <title>Edison&apos;&apos;s Kinetoscope: Cinema for One</title>
+    <id>https://his.tvcn.org/en/article/edison-kinetoscope/</id>
+    <link href="https://his.tvcn.org/en/article/edison-kinetoscope/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>The Kinetoscope put moving images in a box for one viewer; cinema had not</summary>
+  </entry>
+  <entry>
+    <title>News short-form evolution: from cinema newsreels to vertical briefs</title>
+    <id>https://his.tvcn.org/en/article/history-newsreel/</id>
+    <link href="https://his.tvcn.org/en/article/history-newsreel/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Three stages of news short form, cinema newsreel, TV news package and mobile vertical brief, comparing changes in length, sound and verification.</summary>
+  </entry>
+  <entry>
+    <title>Subtitle technology evolution: from cinema titles to automatic captions</title>
+    <id>https://his.tvcn.org/en/article/history-subtitle-culture/</id>
+    <link href="https://his.tvcn.org/en/article/history-subtitle-culture/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Three stages of subtitles, cinema hand-lettered titles, TV closed captions and online automatic captions, comparing cost, readability and who proofreads.</summary>
+  </entry>
+  <entry>
+    <title>Lumière: The Train That Made People Flinch</title>
+    <id>https://his.tvcn.org/en/article/lumiere/</id>
+    <link href="https://his.tvcn.org/en/article/lumiere/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>The Lumière brothers projected a train arriving, and the audience flinched</summary>
+  </entry>
+  <entry>
+    <title>Montage: Shots Learned to Mean</title>
+    <id>https://his.tvcn.org/en/article/montage/</id>
+    <link href="https://his.tvcn.org/en/article/montage/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Montage cut unrelated shots together and let the audience build the cause.</summary>
+  </entry>
+  <entry>
+    <title>Muybridge: The Second a Horse Ran</title>
+    <id>https://his.tvcn.org/en/article/muybridge/</id>
+    <link href="https://his.tvcn.org/en/article/muybridge/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Muybridge lined up cameras to split a horse&apos;s gait and showed a moment the</summary>
+  </entry>
+  <entry>
+    <title>1839: Photography Becomes a Reproducible Image</title>
+    <id>https://his.tvcn.org/en/article/1839/</id>
+    <link href="https://his.tvcn.org/en/article/1839/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>After the Daguerreotype was made public, images could be fixed on metal, copied, circulated, and collected. It changed who could claim to show the world.</summary>
+  </entry>
+  <entry>
+    <title>Smartphone Video: Everyone Has a Camera</title>
+    <id>https://his.tvcn.org/en/article/smartphone-video/</id>
+    <link href="https://his.tvcn.org/en/article/smartphone-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Smartphone video made the camera wearable; shooting moved from event to everyday.</summary>
+  </entry>
+  <entry>
+    <title>Sound Era: The Voice Arrived</title>
+    <id>https://his.tvcn.org/en/article/sound-era/</id>
+    <link href="https://his.tvcn.org/en/article/sound-era/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Sound turned cinema from watching action to hearing people, and forced studios</summary>
+  </entry>
+  <entry>
+    <title>Streaming: Watching Became a List</title>
+    <id>https://his.tvcn.org/en/article/streaming/</id>
+    <link href="https://his.tvcn.org/en/article/streaming/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Streaming turned viewing from a schedule into a list, and redesigned length</summary>
+  </entry>
+  <entry>
+    <title>Technicolor: Color Became a Selling Point</title>
+    <id>https://his.tvcn.org/en/article/technicolor/</id>
+    <link href="https://his.tvcn.org/en/article/technicolor/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Technicolor was not natural color; it made color a spectacle worth buying</summary>
+  </entry>
+  <entry>
+    <title>VFX History: From Glass Paintings to CG</title>
+    <id>https://his.tvcn.org/en/article/vfx-history/</id>
+    <link href="https://his.tvcn.org/en/article/vfx-history/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>&apos;VFX moved from glass paintings and miniatures to CG; tools changed, the</summary>
+  </entry>
+  <entry>
+    <title>Video Tape: Television Could Replay</title>
+    <id>https://his.tvcn.org/en/article/video-tape/</id>
+    <link href="https://his.tvcn.org/en/article/video-tape/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Video tape freed television from live-only and made recording, editing, and</summary>
+  </entry>
+  <entry>
+    <title>Accessible Captions: Let People Who Cannot Hear Follow</title>
+    <id>https://his.tvcn.org/en/article/accessibility-caption/</id>
+    <link href="https://his.tvcn.org/en/article/accessibility-caption/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Accessible captions tell Deaf viewers who speaks, what happens, and how it</summary>
+  </entry>
+  <entry>
+    <title>Data Security: Client Privacy and Leaks</title>
+    <id>https://his.tvcn.org/en/article/data-security/</id>
+    <link href="https://his.tvcn.org/en/article/data-security/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Data security covers drives, cloud, chat, and forwarding; client privacy</summary>
+  </entry>
+  <entry>
+    <title>Documentary Ethics: Filming Vulnerable People</title>
+    <id>https://his.tvcn.org/en/article/documentary-ethics/</id>
+    <link href="https://his.tvcn.org/en/article/documentary-ethics/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>&apos;Ask three things: does he know the consequence, can he withdraw, and can</summary>
+  </entry>
+  <entry>
+    <title>Location Release: What the Paper Says</title>
+    <id>https://his.tvcn.org/en/article/location-release/</id>
+    <link href="https://his.tvcn.org/en/article/location-release/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A location release states hours, areas, disruption, damage, and footage rights.</summary>
+  </entry>
+  <entry>
+    <title>Privacy and Blurring: When It Is Required</title>
+    <id>https://his.tvcn.org/en/article/privacy-blur/</id>
+    <link href="https://his.tvcn.org/en/article/privacy-blur/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Blurring is not politeness; addresses, plates, medical records, and minors</summary>
+  </entry>
+  <entry>
+    <title>Algorithm Feed: Why the Same Thing Again?</title>
+    <id>https://his.tvcn.org/en/article/algorithm-feed/</id>
+    <link href="https://his.tvcn.org/en/article/algorithm-feed/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Feeds amplify what holds attention; the longer you stay, the more it assumes</summary>
+  </entry>
+  <entry>
+    <title>Clickbait: What the Title Promises, What the Body Gives</title>
+    <id>https://his.tvcn.org/en/article/clickbait/</id>
+    <link href="https://his.tvcn.org/en/article/clickbait/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Clickbait promises a strong result and delivers a weak example; summarize</summary>
+  </entry>
+  <entry>
+    <title>Deepfake Detection: Look Beyond the Face</title>
+    <id>https://his.tvcn.org/en/article/deepfake/</id>
+    <link href="https://his.tvcn.org/en/article/deepfake/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Look beyond the face: teeth, ears, blinks, background text, and light direction.</summary>
+  </entry>
+  <entry>
+    <title>Edit Manipulation: Which Sentence Was Cut?</title>
+    <id>https://his.tvcn.org/en/article/edit-manipulation/</id>
+    <link href="https://his.tvcn.org/en/article/edit-manipulation/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Editing manipulation often removes one sentence; cut the premise and the</summary>
+  </entry>
+  <entry>
+    <title>Headline and thumbnail evidence check: 3 steps to spot exaggeration</title>
+    <id>https://his.tvcn.org/en/article/literacy-headline-test/</id>
+    <link href="https://his.tvcn.org/en/article/literacy-headline-test/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>When a shocking headline or thumbnail appears, use three steps to check image source, headline promise and whether the body actually delivers the evidence.</summary>
+  </entry>
+  <entry>
+    <title>Recognizing synthetic voice: 3 clues and 1 verification step</title>
+    <id>https://his.tvcn.org/en/article/literacy-synthetic-voice/</id>
+    <link href="https://his.tvcn.org/en/article/literacy-synthetic-voice/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>When a voice sounds synthetic, read three clues in prosody, breathing and context, then run one verification through a callback or original source.</summary>
+  </entry>
+  <entry>
+    <title>News Video: Scene, Secondhand Source, Verification</title>
+    <id>https://his.tvcn.org/en/article/news-video/</id>
+    <link href="https://his.tvcn.org/en/article/news-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Separate scene, secondhand source, and verification; an unverified scene</summary>
+  </entry>
+  <entry>
+    <title>Platform Rules: What Gets Throttled</title>
+    <id>https://his.tvcn.org/en/article/platform-rules/</id>
+    <link href="https://his.tvcn.org/en/article/platform-rules/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>&apos;Platform limits are not magic: reposts, exaggerated promises, engagement</summary>
+  </entry>
+  <entry>
+    <title>Source Check: Who Posted It First?</title>
+    <id>https://his.tvcn.org/en/article/source-check/</id>
+    <link href="https://his.tvcn.org/en/article/source-check/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>&gt;-</summary>
+  </entry>
+  <entry>
+    <title>Sponsorship Disclosure: Make the Ad Visible</title>
+    <id>https://his.tvcn.org/en/article/sponsorship-disclosure/</id>
+    <link href="https://his.tvcn.org/en/article/sponsorship-disclosure/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Disclose sponsorship before the recommendation, not in the last line of the</summary>
+  </entry>
+  <entry>
+    <title>Statistics Video: Did the Chart Lie?</title>
+    <id>https://his.tvcn.org/en/article/statistics-video/</id>
+    <link href="https://his.tvcn.org/en/article/statistics-video/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Check where the axis starts, what the total is, and whether the same group</summary>
+  </entry>
+  <entry>
+    <title>1905 Dingjunshan: where Chinese cinema began</title>
+    <id>https://his.tvcn.org/en/article/china-cinema-1905/</id>
+    <link href="https://his.tvcn.org/en/article/china-cinema-1905/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From Fengtai Photo Studio, Tan Xinpei’s opera excerpts and early Beijing screenings: separating evidence, legend and usable craft lessons behind “the first Chinese film”.</summary>
+  </entry>
+  <entry>
+    <title>Shanghai’s silent era: studios, stars and urban audiences</title>
+    <id>https://his.tvcn.org/en/article/china-cinema-shanghai-silent/</id>
+    <link href="https://his.tvcn.org/en/article/china-cinema-shanghai-silent/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From Mingxing and Lianhua to Orphan Rescues Grandfather and the roots of left-wing cinema: how Shanghai turned film into an urban industry with stars, cinemas and audiences.</summary>
+  </entry>
+  <entry>
+    <title>Left-wing and wartime cinema in 1930s China: reality inside genre</title>
+    <id>https://his.tvcn.org/en/article/china-left-wing-cinema/</id>
+    <link href="https://his.tvcn.org/en/article/china-left-wing-cinema/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From The Torrent, The Goddess and Street Angel to wartime documentary and propaganda: how Chinese cinema formed a realist tradition amid social crisis.</summary>
+  </entry>
+  <entry>
+    <title>New China’s studio system, 1949–1966</title>
+    <id>https://his.tvcn.org/en/article/china-cinema-new-era-1949/</id>
+    <link href="https://his.tvcn.org/en/article/china-cinema-new-era-1949/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From state-run studios in the Northeast, Beijing and Shanghai to revolutionary history films, ethnic-minority stories and animation: the industrial organisation and screen language of the “Seventeen Years” cinema.</summary>
+  </entry>
+  <entry>
+    <title>China’s TV launch in 1958: from a makeshift studio to the family screen</title>
+    <id>https://his.tvcn.org/en/article/china-tv-1958/</id>
+    <link href="https://his.tvcn.org/en/article/china-tv-1958/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Using Beijing Television’s trial broadcasts in May 1958 and official launch on 2 September 1958, this page shows how Chinese television began with almost no technology, trained staff or programme formats.</summary>
+  </entry>
+  <entry>
+    <title>The 1983 Spring Festival Gala: how a live show became a family ritual</title>
+    <id>https://his.tvcn.org/en/article/china-spring-festival-gala/</id>
+    <link href="https://his.tvcn.org/en/article/china-spring-festival-gala/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From the first live CCTV Spring Festival Gala on 12 February 1983 and Li Guyi’s “Xianglian” to the golden age of TV drama: how Chinese television created shared national time.</summary>
+  </entry>
+  <entry>
+    <title>China’s Fifth Generation and the 1980s reinvention of film language</title>
+    <id>https://his.tvcn.org/en/article/china-fifth-generation/</id>
+    <link href="https://his.tvcn.org/en/article/china-fifth-generation/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From the reopening of the Beijing Film Academy to Yellow Earth and Red Sorghum: how the Fifth Generation rebuilt Chinese film aesthetics through composition, colour, empty space and folk ritual.</summary>
+  </entry>
+  <entry>
+    <title>Chinese documentary: from newsreel to independent observation</title>
+    <id>https://his.tvcn.org/en/article/china-documentary/</id>
+    <link href="https://his.tvcn.org/en/article/china-documentary/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Tracing newsreel, television documentary and independent non-fiction: how documentary in China expanded from reporting and advocacy into a method for recording ordinary lives.</summary>
+  </entry>
+  <entry>
+    <title>Shanghai Animation Film Studio and the “Chinese animation school”</title>
+    <id>https://his.tvcn.org/en/article/animation-china-sfm/</id>
+    <link href="https://his.tvcn.org/en/article/animation-china-sfm/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From its founding in 1957 to ink-wash, paper-cut, puppet and hand-drawn features: how Shanghai Animation Film Studio built an animation language distinct from Disney out of Chinese visual traditions.</summary>
+  </entry>
+  <entry>
+    <title>Ink-wash animation: from Baby Tadpoles to Feeling from Mountain and Water</title>
+    <id>https://his.tvcn.org/en/article/animation-china-ink/</id>
+    <link href="https://his.tvcn.org/en/article/animation-china-ink/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>How ink-wash animation combined rice-paper diffusion, layered photography and frame-by-frame motion before computers, and why the technique resists simple copying.</summary>
+  </entry>
+  <entry>
+    <title>Havoc in Heaven and Nezha Conquers the Dragon King: two peaks of hand-drawn feature animation</title>
+    <id>https://his.tvcn.org/en/article/animation-china-havoc-nezha/</id>
+    <link href="https://his.tvcn.org/en/article/animation-china-havoc-nezha/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From Wan Laiming, Zhang Guangyu’s design and Peking-opera movement to Nezha’s tragic-hero narrative: how Chinese hand-drawn animation built its own aesthetic at feature length.</summary>
+  </entry>
+  <entry>
+    <title>Paper-cut and puppet animation: flat joints and physical weight</title>
+    <id>https://his.tvcn.org/en/article/animation-china-paper-puppet/</id>
+    <link href="https://his.tvcn.org/en/article/animation-china-paper-puppet/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From Pigsy Eats Watermelon to The Magic Brush and Afanti: how the Shanghai studio turned folk paper-cut and puppetry into two distinct stop-motion crafts.</summary>
+  </entry>
+  <entry>
+    <title>1980s animation pluralism: The Nine-Coloured Deer, Three Monks and Legend of Sealed Book</title>
+    <id>https://his.tvcn.org/en/article/animation-china-1980s/</id>
+    <link href="https://his.tvcn.org/en/article/animation-china-1980s/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>In the decade after reform and opening, the Shanghai studio ranged across Dunhuang murals, fable narrative, folk paper-cut and feature fantasy, leaving several very different landmarks.</summary>
+  </entry>
+  <entry>
+    <title>Hulu Brothers and TV animation: serialisation, marketisation and the outsourcing era</title>
+    <id>https://his.tvcn.org/en/article/animation-china-tv-series/</id>
+    <link href="https://his.tvcn.org/en/article/animation-china-tv-series/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From Hulu Brothers in 1986 to the market shift of the 1990s: how Chinese animation moved from studio shorts and features into TV series and commercial competition.</summary>
+  </entry>
+  <entry>
+    <title>The twelve principles and timing: from Disney to digital animation</title>
+    <id>https://his.tvcn.org/en/article/animation-principles/</id>
+    <link href="https://his.tvcn.org/en/article/animation-principles/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>How squash and stretch, anticipation, follow-through, ease in and out and other principles moved from hand-drawn experience into a shared language across 2D, 3D and motion graphics.</summary>
+  </entry>
+  <entry>
+    <title>The 3D animation pipeline: from Toy Story to real-time rendering</title>
+    <id>https://his.tvcn.org/en/article/animation-3d-pipeline/</id>
+    <link href="https://his.tvcn.org/en/article/animation-3d-pipeline/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>Through modelling, rigging, animation, look development, lighting, rendering and compositing: how 3D animation since 1995 moved from technical breakthrough to everyday production.</summary>
+  </entry>
+  <entry>
+    <title>Chinese cinema at war, 1937–1945: migration and documentary</title>
+    <id>https://his.tvcn.org/en/article/china-wartime-cinema/</id>
+    <link href="https://his.tvcn.org/en/article/china-wartime-cinema/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>How the move inland, Chongqing studios and the Yan’an Film Group reshaped Chinese cinema.</summary>
+  </entry>
+  <entry>
+    <title>1945–1949: the classic years of postwar Chinese cinema</title>
+    <id>https://his.tvcn.org/en/article/china-postwar-classics/</id>
+    <link href="https://his.tvcn.org/en/article/china-postwar-classics/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From The Spring River Flows East and Spring in a Small Town to Kunlun and Wenhua: mature storytelling amid industrial crisis.</summary>
+  </entry>
+  <entry>
+    <title>Ethnic-minority and regional cinema: multiple Chinese perspectives</title>
+    <id>https://his.tvcn.org/en/article/china-ethnic-cinema/</id>
+    <link href="https://his.tvcn.org/en/article/china-ethnic-cinema/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From 1950s–60s musical films to contemporary regional work: how Chinese screens portray multi-ethnic life and which stereotypes to avoid.</summary>
+  </entry>
+  <entry>
+    <title>1980–1999: how Chinese TV series became a national narrative</title>
+    <id>https://his.tvcn.org/en/article/china-tv-series-reform/</id>
+    <link href="https://his.tvcn.org/en/article/china-tv-series-reform/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From The Eighteenth Enemy and Yearning to Romance of the Three Kingdoms and My Fair Princess: genre splitting and viewing culture across two decades.</summary>
+  </entry>
+  <entry>
+    <title>Since the 1990s: China’s new documentary movement and its methods</title>
+    <id>https://his.tvcn.org/en/article/china-new-documentary/</id>
+    <link href="https://his.tvcn.org/en/article/china-new-documentary/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>From Bumming in Beijing to independent documentary: long observation, personal voice and location sound fill gaps left by grand narratives.</summary>
+  </entry>
+  <entry>
+    <title>Topic: the Chinese animation school in 3 dated milestones</title>
+    <id>https://his.tvcn.org/en/article/china-animation-school/</id>
+    <link href="https://his.tvcn.org/en/article/china-animation-school/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A source-checked topic guide to the Chinese animation school: timeline, workflow shifts, worked comparison and evidence limits.</summary>
+  </entry>
+  <entry>
+    <title>Topic: 1990s Chinese documentary in 3 dated milestones</title>
+    <id>https://his.tvcn.org/en/article/china-documentary-1990s/</id>
+    <link href="https://his.tvcn.org/en/article/china-documentary-1990s/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A source-checked topic guide to 1990s Chinese documentary: timeline, workflow shifts, worked comparison and evidence limits.</summary>
+  </entry>
+  <entry>
+    <title>Topic: Chinese film market reform and New Year films in 3 dated milestones</title>
+    <id>https://his.tvcn.org/en/article/china-cinema-market-reform/</id>
+    <link href="https://his.tvcn.org/en/article/china-cinema-market-reform/"/>
+    <updated>2026-12-18T00:00:00+08:00</updated>
+    <summary>A source-checked topic guide to Chinese film market reform and New Year films: timeline, workflow shifts, worked comparison and evidence limits.</summary>
+  </entry>
+</feed>

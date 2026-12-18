@@ -2,11 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://his.tvcn.org/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/articles/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/china/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/section/history/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/section/animation/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/section/literacy/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/articles/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/china/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/section/history/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/section/animation/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/section/literacy/</loc><lastmod>2026-12-17</lastmod></url>
@@ -86,6 +88,30 @@
   <url><loc>https://his.tvcn.org/article/source-check/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/article/sponsorship-disclosure/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/article/statistics-video/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-cinema-1905/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-cinema-shanghai-silent/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-left-wing-cinema/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-cinema-new-era-1949/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-tv-1958/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-spring-festival-gala/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-fifth-generation/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-documentary/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/animation-china-sfm/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/animation-china-ink/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/animation-china-havoc-nezha/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/animation-china-paper-puppet/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/animation-china-1980s/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/animation-china-tv-series/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/animation-principles/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/animation-3d-pipeline/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-wartime-cinema/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-postwar-classics/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-ethnic-cinema/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-tv-series-reform/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-new-documentary/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-animation-school/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-documentary-1990s/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/article/china-cinema-market-reform/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/article/history-cel-to-digital/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/article/history-stop-motion-evolution/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/article/literacy-ai-animation-rights/</loc><lastmod>2026-12-17</lastmod></url>
@@ -162,4 +188,28 @@
   <url><loc>https://his.tvcn.org/en/article/source-check/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/article/sponsorship-disclosure/</loc><lastmod>2026-12-17</lastmod></url>
   <url><loc>https://his.tvcn.org/en/article/statistics-video/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-cinema-1905/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-cinema-shanghai-silent/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-left-wing-cinema/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-cinema-new-era-1949/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-tv-1958/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-spring-festival-gala/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-fifth-generation/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-documentary/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/animation-china-sfm/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/animation-china-ink/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/animation-china-havoc-nezha/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/animation-china-paper-puppet/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/animation-china-1980s/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/animation-china-tv-series/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/animation-principles/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/animation-3d-pipeline/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-wartime-cinema/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-postwar-classics/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-ethnic-cinema/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-tv-series-reform/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-new-documentary/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-animation-school/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-documentary-1990s/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://his.tvcn.org/en/article/china-cinema-market-reform/</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>
