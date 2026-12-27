@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>开源视频生成模型简史：从研究演示到本地可跑 · TVCN 影像史</title>
+<meta name="description" content="按论文、仓库与许可可核的时间节点，理清视频生成模型怎样从闭门演示走到 24GB 显存可本地运行，以及开源为什么不等于可商用。">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="canonical" href="https://his.tvcn.org/article/open-video-model-history/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="开源视频生成模型简史：从研究演示到本地可跑 · TVCN 影像史">
+<meta property="og:description" content="按论文、仓库与许可可核的时间节点，理清视频生成模型怎样从闭门演示走到 24GB 显存可本地运行，以及开源为什么不等于可商用。">
+<meta property="og:url" content="https://his.tvcn.org/article/open-video-model-history/">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"开源视频生成模型简史：从研究演示到本地可跑","description":"按论文、仓库与许可可核的时间节点，理清视频生成模型怎样从闭门演示走到 24GB 显存可本地运行，以及开源为什么不等于可商用。","inLanguage":"zh-CN","mainEntityOfPage":"https://his.tvcn.org/article/open-video-model-history/","url":"https://his.tvcn.org/article/open-video-model-history/","dateModified":"2026-12-27","datePublished":"2026-12-27","author":{"@type":"Organization","name":"TVCN 研究组"},"publisher":{"@type":"Organization","@id":"https://tvcn.org/#organization","name":"TVCN","url":"https://tvcn.org/"},"image":"https://his.tvcn.org/assets/og-cover.jpg"}</script>
+<link rel="stylesheet" href="../../assets/tokens.css">
+<link rel="stylesheet" href="../../assets/article.css">
+<link rel="stylesheet" href="../../assets/reading.css">
+<link rel="stylesheet" href="../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://his.tvcn.org/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://his.tvcn.org/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://his.tvcn.org/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-his static-page">
+<a class="skip-link" href="#main">跳到正文</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="../../" aria-label="TVCN 影像史 首页">
+      <span class="v5-brand-badge" aria-hidden="true">🏛️</span>
+      <span class="v5-brand-text">影像史<small>TVCN · 从暗箱到流媒体，读懂影像的来路与边界</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="全站导航"><a class="v5-nav-link" href="https://tvcn.org/"><span aria-hidden="true">☀</span>首页</a><a class="v5-nav-link" href="https://watch.tvcn.org/"><span aria-hidden="true">📺</span>看视频</a><a class="v5-nav-link" href="https://learn.tvcn.org/"><span aria-hidden="true">🎓</span>学视频</a><a class="v5-nav-link" href="https://ai.tvcn.org/"><span aria-hidden="true">🤖</span>AI 做视频</a><a class="v5-nav-link" href="https://his.tvcn.org/" aria-current="page"><span aria-hidden="true">🏛️</span>影像史</a><a class="v5-nav-link" href="https://res.tvcn.org/"><span aria-hidden="true">🧩</span>素材</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/search/" aria-label="搜索全站"><span aria-hidden="true">🔍</span><span class="v5-pill-label">搜索</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../en/article/open-video-model-history/" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">明暗</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="../../section/history/">影像史长廊</a><span>/</span><span>开源视频生成模型简史：从研究演示到本地可跑</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../section/history/">← 🏛️ 影像史长廊</a>
+  <span class="v5-tag">专业进阶</span>
+  <span class="v5-small v5-muted">约 12 分钟 · 历史</span>
+  <span class="v5-lesson-tools"><a href="https://his.tvcn.org/article/tool-release-check/">🧰 发布前版权与授权自检表：12 项逐条过</a><a href="https://learn.tvcn.org/article/ai-video-tool/">🧰 AI 视频工具：先看可控性</a><a href="https://learn.tvcn.org/article/method-platform-reject/">🧰 平台不过审</a></span>
+</div>
+<header class="article-hero"><p class="eyebrow">影像史长廊 / 历史</p><h1>开源视频生成模型简史：从研究演示到本地可跑</h1><p class="article-deck">按论文、仓库与许可可核的时间节点，理清视频生成模型怎样从闭门演示走到 24GB 显存可本地运行，以及开源为什么不等于可商用。</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="historical-analysis">历史分析</span><span>历史 · 专业进阶</span><span>TVCN 研究组</span><span>最后核对 2026-12-27</span></div></header>
+<nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">开源不等于可商用：四类许可</a></li><li><a href="#section-3">完整例子：24GB 显存怎么选模型</a></li><li><a href="#section-4">验收清单</a></li><li><a href="#section-5">来源与证据</a></li><li><a href="#section-6">参考与延伸阅读</a></li></ol></nav>
+<article class="article-body"><p>开源视频生成模型不是某一天突然出现的。它沿着三条线推进：研究论文把视频生成变成可训练的工程问题，开源社区用可复现的代码降低门槛，模型厂商在 2024 年底到 2025 年把十亿参数级模型放到公开许可下。把这三条线分开看，就不容易被“最强模型”之类的宣传词带偏。</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="open-video-model-history-core" data-image-nature="editorial-illustration">
+<img src="../../assets/notes/open-video-model-history.svg" width="1280" height="720" alt="开源视频生成模型五个阶段的时间线：2022 扩散进入视频、2023 开源权重、2024 十亿级开源、2025 初 Wan 2.1、2025 中 Wan 2.2。" loading="lazy" decoding="async">
+<figcaption>从 2022 年扩散模型进入视频，到 2025 年 7 月 Wan 2.2 以 Apache 2.0 开源，每一阶段都对应可查的论文、仓库或官方发布。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+<p><strong>结论：</strong> 视频生成走向本地可跑，靠的是三件事同时发生——扩散模型方法公开（2022）、开源权重出现（2023）、以及 Apache 2.0 这类宽松许可下的大模型放出（2025）。选模型时先查“有没有权重、什么许可、官方给的显存与分辨率”，再谈效果。</p>
+<p><strong>适用条件：</strong> 你想在本地或自己的服务器上做短视频镜头、分镜预演、素材变体，预算有限，愿意花时间读仓库说明与许可原文。</p>
+<p><strong>不适用：</strong> 要求广播级稳定交付、需要确定性画面控制、或所在机构禁止使用生成式模型时，不要把“本地可跑”当作“可以交付”。</p>
+<p><strong>今天怎么用</strong></p>
+<ul><li>把模型按“论文出处、首发日期、权重许可、官方显存口径”四项登记成台账，模型更新时只改一行。</li><li>先看官方仓库的 README 与 LICENSE，再看第三方测评；测评只作参考，不作许可依据。</li><li>本地部署前，用官方给出的最小模型或低分辨率档位跑通一条 5 秒样片，再决定是否升档。</li></ul>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">时间</th><th scope="col">事件</th><th scope="col">公开材料</th><th scope="col">改变了什么</th></tr>
+</thead>
+<tbody>
+<tr><td>2022-04</td><td>Video Diffusion Models</td><td>arXiv:2204.03458</td><td>把去噪扩散模型用于视频，证明时空联合训练可行</td></tr>
+<tr><td>2022-05</td><td>CogVideo</td><td>arXiv:2205.15868；GitHub THUDM/CogVideo</td><td>较早开源的文本到视频代码与模型</td></tr>
+<tr><td>2022-09 至 10</td><td>Make-A-Video、Imagen Video</td><td>arXiv:2209.14792、arXiv:2210.02303</td><td>闭门演示把质量上限抬高，但权重未公开</td></tr>
+<tr><td>2023-11</td><td>Stable Video Diffusion</td><td>arXiv:2311.15127</td><td>图生视频放出权重，本地玩家第一次能上手</td></tr>
+<tr><td>2024-02</td><td>Open-Sora</td><td>GitHub hpcaitech/Open-Sora</td><td>用公开代码复现训练与推理全流程</td></tr>
+<tr><td>2024-08</td><td>CogVideoX</td><td>arXiv:2408.06072；GitHub THUDM/CogVideo</td><td>5B 级开源模型，单卡可跑的门槛下降</td></tr>
+<tr><td>2024-11</td><td>LTX-Video</td><td>GitHub Lightricks/LTX-Video</td><td>主打更快的生成速度，面向消费级显卡</td></tr>
+<tr><td>2024-12-03</td><td>HunyuanVideo</td><td>arXiv:2412.03603；GitHub Tencent-Hunyuan/HunyuanVideo</td><td>13B 开源权重，但使用腾讯社区许可，不等于通用开源</td></tr>
+<tr><td>2025-02-25</td><td>Wan 2.1</td><td>GitHub Wan-Video/Wan2.1</td><td>Apache 2.0 下的 14B 与 1.3B 两档；1.3B 官方称 8.2GB 显存可生成 480P</td></tr>
+<tr><td>2025-07-28</td><td>Wan 2.2</td><td>Alibaba Cloud Blog 602413</td><td>首个开源 MoE 视频模型：总参 27B、每步激活 14B，另有 5B 统一模型，Apache 2.0</td></tr>
+</tbody>
+</table></div>
+<blockquote class="v5-quote"><p>读表提醒：发布时间以论文或官方仓库为准；同一模型后续常有小幅更新（2.1 → 2.2），台账里记清版本号，不要只写“Wan”。</p></blockquote>
+<h2 id="section-2">开源不等于可商用：四类许可</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">许可类型</th><th scope="col">代表模型</th><th scope="col">要核对什么</th><th scope="col">常见误区</th></tr>
+</thead>
+<tbody>
+<tr><td>Apache 2.0 等宽松许可</td><td>Wan 2.1、Wan 2.2、Open-Sora</td><td>保留版权与许可声明；商标与专利条款</td><td>以为生成内容自动归属平台，或反过来以为平台拥有你的提示词</td></tr>
+<tr><td>社区许可（带条件）</td><td>HunyuanVideo（腾讯社区许可）</td><td>地域限制、月活门槛、是否需要另行申请</td><td>看到“开源”二字就当成可无条件商用</td></tr>
+<tr><td>负责任使用类许可</td><td>部分模型采用 OpenRAIL 系许可</td><td>用途限制清单、下游分发是否需同样限制</td><td>只看代码仓库 license，忽略权重仓库的模型卡</td></tr>
+<tr><td>未放权重的研究模型</td><td>Make-A-Video、Imagen Video 等</td><td>只能读论文，没有可下载权重</td><td>把论文演示当作可复现产品</td></tr>
+</tbody>
+</table></div>
+<p><strong>核对顺序：</strong> 代码仓库 LICENSE → 权重仓库（Hugging Face / ModelScope）模型卡 → 官方 FAQ 与商标条款 → 平台规则与行业规范。四处有一处不确定，就按“不可商用”处理，直到问清楚为止。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">动机</th><th scope="col">具体收益</th><th scope="col">代价</th></tr>
+</thead>
+<tbody>
+<tr><td>数据不出本机</td><td>客户素材、未公开剧本留在本地硬盘</td><td>需要自己承担环境、驱动与安全更新</td></tr>
+<tr><td>成本可预测</td><td>一次装好后按电费和折旧算</td><td>显卡采购或租用前期投入高</td></tr>
+<tr><td>版本可锁定</td><td>模型权重与推理代码可存档复现</td><td>老版本可能缺修复补丁，需自行记录</td></tr>
+<tr><td>工作流可拼装</td><td>可以和剪辑、字幕、配音脚本串起来</td><td>没有客服兜底，出问题要读日志与 issue</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-3">完整例子：24GB 显存怎么选模型</h2>
+<p>某三人内容小组要做 5 秒、720P 以下的产品镜头预演，准备了一台 24GB 显存的显卡。按官方公开口径做一版选型表（未在本机实测，仅作预算推演）：</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">候选</th><th scope="col">官方公开口径</th><th scope="col">24GB 显存判断</th><th scope="col">建议</th></tr>
+</thead>
+<tbody>
+<tr><td>Wan 2.1 1.3B</td><td>官方称 480P 约需 8.2GB 显存</td><td>富余，先跑通全流程</td><td>作为第一档试跑</td></tr>
+<tr><td>Wan 2.1 14B</td><td>官方推荐更高显存档位，未给 24GB 结论</td><td>需要量化或分块推理，速度下降</td><td>只在 1.3B 验证通过后再试</td></tr>
+<tr><td>Wan 2.2 TI2V-5B</td><td>官方称可在消费级显卡运行，输出 720P 24fps</td><td>较可行，需按仓库说明调整</td><td>需要 720P 时优先试</td></tr>
+<tr><td>Wan 2.2 A14B 系列</td><td>总参 27B、激活 14B</td><td>24GB 下吃紧</td><td>先看官方显存说明再决定</td></tr>
+</tbody>
+</table></div>
+<p><strong>工期记录写法：</strong> “5 秒 720P 单条，8 步采样，含加载 3 分 20 秒；失败 2 次，失败原因均为提示词过长导致截断。”这种记录比“效果不错”有用得多。</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">失败现象</th><th scope="col">可能原因</th><th scope="col">修复动作</th></tr>
+</thead>
+<tbody>
+<tr><td>安装完 import 直接报 CUDA 错误</td><td>PyTorch 版本与显卡驱动不匹配</td><td>按官方 README 的版本表重装，不要混用旧环境</td></tr>
+<tr><td>显存不足（OOM）</td><td>分辨率、帧数或精度超过当前档位</td><td>降分辨率或帧数，改用量化版或小模型</td></tr>
+<tr><td>生成画面闪烁、物体变形</td><td>提示词过长被截断，或步数过低</td><td>缩短提示词到官方上限内，提高步数重试</td></tr>
+<tr><td>画面有水印或标识覆盖</td><td>用了带标识约束的权重却未按许可署名</td><td>按许可要求署名或替换为其他模型</td></tr>
+<tr><td>想商用却发现许可不允许</td><td>只看了代码 license，没看权重模型卡</td><td>换用 Apache 2.0 模型，或取得书面授权后再用</td></tr>
+<tr><td>同样的提示词每次结果差异大</td><td>未固定随机种子与采样器</td><td>记录 seed、采样器、步数，复现时一起带上</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-4">验收清单</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>模型名称、版本、发布日期已记录在台账，能指出对应论文或仓库。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>代码许可与权重许可分别核对过，并保存了页面快照或链接。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>官方给出的显存、分辨率、时长口径已抄进记录，标明了是否本机实测。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>本机已用最小档位跑通至少一条样片，记录了耗时、失败次数与原因。</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>商用或对外发布前，已核对平台规则与 AI 标识要求。</span></label></li>
+</ul>
+<ul>
+<li>本页是历史与选型说明，不构成法律意见；许可以仓库与模型卡原文为准。</li>
+<li>本页不评价具体模型画质排名，也不承诺任何显卡都能运行；显存数字均为官方公开口径并已注明来源。</li>
+<li>涉及生成内容归属、训练数据争议与平台标识要求，请看<a href="https://his.tvcn.org/article/ai-label-law/">AI 标识法规与平台规则</a>与<a href="https://his.tvcn.org/article/ai-video-history/">AI 视频发展简史</a>。</li>
+</ul>
+<h2 id="section-5">来源与证据</h2>
+<p>核查日期：2026-12-27；下次复核：2027-06-25（模型许可变化频繁，届时以官方仓库与模型卡为准）。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与编写说明</p><span class="mono">2026-12-27</span></div><div class="article-credit-grid"><div><b>作者</b><p>TVCN 研究组</p></div><div><b>性质</b><p>TVCN 编辑内容；公开来源用于核对术语、规范与方法边界，具体条款以来源页现行版本为准。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准；条件变化时请按验收清单复测。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">来源说明 / Sources</p><span class="mono">公开来源与现场复核</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<h2 id="section-6">参考与延伸阅读</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2204.03458" target="_blank" rel="noopener">1. Ho et al., Video Diffusion Models, arXiv:2204.03458</a> — 官方公开页面</li>
+<li>Hong et al., CogVideo, arXiv:2205.15868，https://arxiv.org/abs/2205.15868 ；代码仓库 https://github.com/THUDM/CogVideo</li>
+<li><a href="https://arxiv.org/abs/2311.15127" target="_blank" rel="noopener">3. Blattmann et al., Stable Video Diffusion, arXiv:2311.15127</a> — 官方公开页面</li>
+<li><a href="https://arxiv.org/abs/2408.06072" target="_blank" rel="noopener">4. Yang et al., CogVideoX, arXiv:2408.06072</a> — 官方公开页面</li>
+<li>Kong et al., HunyuanVideo, arXiv:2412.03603，https://arxiv.org/abs/2412.03603 ；仓库 https://github.com/Tencent-Hunyuan/HunyuanVideo</li>
+<li><a href="https://github.com/Wan-Video/Wan2.1" target="_blank" rel="noopener">6. Wan-Video, Wan2.1 官方仓库（Apache 2.0）</a> — 官方公开页面</li>
+<li><a href="https://www.alibabacloud.com/blog/602413" target="_blank" rel="noopener">7. Alibaba Cloud, Alibaba Releases Wan2.2, 2025-07-29</a> — 官方公开页面</li>
+<li><a href="https://github.com/Lightricks/LTX-Video" target="_blank" rel="noopener">8. Lightricks, LTX-Video 官方仓库</a> — 官方公开页面</li>
+<li><a href="https://github.com/hpcaitech/Open-Sora" target="_blank" rel="noopener">9. hpcaitech, Open-Sora 官方仓库</a> — 官方公开页面</li>
+</ul>
+</aside>
+
+<div class="related"><a href="../../article/ai-video-history/">AI 影像前史：从自动处理走到可追溯生成</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../article/generative-vfx/">生成式后期：AI 进入修复、合成与重制的边界</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div>
+<nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/china-cinema-market-reform/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <button type="button" class="copy-link" data-copy-cite>复制引用</button>
+    <a class="report-link" href="https://github.com/tvcn/visual-media-history/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/generative-vfx/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🏛️</span><span>影像史 · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">从暗箱到流媒体，读懂影像的来路与边界</p>
+      <p class="v5-small v5-muted" style="margin:0">小光陪你从「想看」走到「会拍、会做、会判断」。</p>
+    </div>
+    <div><h3>全站分站</h3><ul><li><a href="https://tvcn.org/">首页</a></li><li><a href="https://watch.tvcn.org/">看视频</a></li><li><a href="https://learn.tvcn.org/">学视频</a></li><li><a href="https://ai.tvcn.org/">AI 做视频</a></li><li><a href="https://his.tvcn.org/">影像史</a></li><li><a href="https://res.tvcn.org/">素材</a></li></ul></div>
+    <div><h3>学习与工具</h3><ul>
+      <li><a href="https://learn.tvcn.org/articles/">全部视频课</a></li>
+      <li><a href="https://learn.tvcn.org/paths/">学习路径</a></li>
+      <li><a href="https://learn.tvcn.org/section/tools/">工具与模板</a></li>
+      <li><a href="https://ai.tvcn.org/">AI 做视频工作库</a></li>
+    </ul></div>
+    <div><h3>关于与帮助</h3><ul>
+      <li><a href="https://tvcn.org/about/">关于与编辑标准</a></li>
+      <li><a href="https://tvcn.org/search/">全站搜索</a></li>
+      <li><a href="https://tvcn.org/photos/">真实图片库与版权台账</a></li>
+      <li><a href="https://tvcn.org/image-credits/">历史图片说明</a></li>
+      <li><a href="https://github.com/tvcn/visual-media-history/issues" target="_blank" rel="noopener">反馈与纠错</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>开源内容仓</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 课程（学视频 + AI 做视频）</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ 影像史知识</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 免费视频资源与数据</a>
+    <span class="v5-small v5-muted">不用打开网站，也能在 GitHub 阅读、引用与提 PR。</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>内容与目录 CC BY-SA 4.0（三个开源内容仓）· 网站代码 MIT · 直播与短剧仅导航至官方来源</span>
+    <span>更新 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="底部站点导航"><a class="v5-tab" href="https://tvcn.org/" aria-label="首页"><b aria-hidden="true">☀</b><span>首页</span></a><a class="v5-tab" href="https://watch.tvcn.org/" aria-label="看视频"><b aria-hidden="true">📺</b><span>看视频</span></a><a class="v5-tab" href="https://learn.tvcn.org/" aria-label="学视频"><b aria-hidden="true">🎓</b><span>学视频</span></a><a class="v5-tab" href="https://ai.tvcn.org/" aria-label="AI做视频"><b aria-hidden="true">🤖</b><span>AI做视频</span></a><a class="v5-tab is-active" href="https://his.tvcn.org/" aria-current="page" aria-label="影像史"><b aria-hidden="true">🏛️</b><span>影像史</span></a><a class="v5-tab" href="https://res.tvcn.org/" aria-label="素材库"><b aria-hidden="true">🧩</b><span>素材库</span></a></nav>
+<script src="../../assets/v5.js" defer></script>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js" defer></script>
+<script src="../../assets/calculators.js" defer></script>
+</body>
+</html>

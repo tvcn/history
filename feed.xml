@@ -707,5 +707,264 @@
       <description>从 1993 年“3 号文件”打破统购统销、1994 年引进分账大片、1997 年单片许可证，到 2002 年院线制落地：用文件、年份与市场数据梳理中国电影发行放映体制改革的关键节点。</description>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
     </item>
+    <item>
+      <title>开源视频生成模型简史：从研究演示到本地可跑</title>
+      <link>https://his.tvcn.org/article/open-video-model-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/open-video-model-history/</guid>
+      <description>按论文、仓库与许可可核的时间节点，理清视频生成模型怎样从闭门演示走到 24GB 显存可本地运行，以及开源为什么不等于可商用。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>生成式后期：AI 进入修复、合成与重制的边界</title>
+      <link>https://his.tvcn.org/article/generative-vfx/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/generative-vfx/</guid>
+      <description>从《犬与少年》的 AI 背景画到 2024 年插卡争议，梳理生成式方法在影视后期能做什么、该在哪些环节停下来，以及片方怎样留证与披露。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>中国短片简史：从学院作业到影展与网络爆款</title>
+      <link>https://his.tvcn.org/article/china-short-film/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/china-short-film/</guid>
+      <description>中国短片有学院作业、影展竞赛、网络短片三条并行的线：1990 年代的校园放映、2006 年起步的 FIRST、2010 年《老男孩》的爆发、2017 年平遥国际电影展，各自解决了什么。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>中国微短剧简史：从投流生意到千亿市场与分类监管</title>
+      <link>https://his.tvcn.org/article/china-microdrama/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/china-microdrama/</guid>
+      <description>微短剧四年走完从野蛮生长到分类分层监管的路：2024 年 6 月 1 日起先审后播、2024 年市场规模 504.4 亿元、2025 年破千亿，以及片名审核、投流成本与同质化争议。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>中国译制片与配音简史：从翻译片组到 AI 声音</title>
+      <link>https://his.tvcn.org/article/china-dubbing/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/china-dubbing/</guid>
+      <description>从 1949 年上影厂翻译片组、1957 年上海电影译制厂独立建厂，到 1970 至 80 年代的译制黄金期，再到原声字幕普及与 AI 配音：译制片留下了怎样的工序与判断标准。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>影院多声道与沉浸声简史：从 Dolby Stereo 到 Atmos 与 ITU 标准</title>
+      <link>https://his.tvcn.org/article/surround-sound-tech/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/surround-sound-tech/</guid>
+      <description>影院声音从单声道走到对象音频：1975 年 Dolby Stereo、1979 年 70mm 磁性 5.1、1992 年 Dolby Digital、2012 年 Dolby Atmos 与 ITU-R BS.2051，每次升级都改变了制作与验收方式。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>法国新浪潮：从影评人到外景地</title>
+      <link>https://his.tvcn.org/article/french-new-wave/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/french-new-wave/</guid>
+      <description>1958–1964 年法国新浪潮的起点、方法（外景、手持、跳切、作者论）与局限；用 4 个节点看懂它为何影响至今。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>意大利新现实主义：在废墟里拍普通人的事</title>
+      <link>https://his.tvcn.org/article/italian-neorealism/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/italian-neorealism/</guid>
+      <description>1945–1952 年意大利新现实主义的代表作品、现场方法与工业限制，解释它为何不是“写实滤镜”。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>德国表现主义电影：把心理画在布景上</title>
+      <link>https://his.tvcn.org/article/german-expressionism/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/german-expressionism/</guid>
+      <description>1920–1927 年德国表现主义的代表作品、视觉方法与历史背景，以及它如何影响后来的黑色电影与恐怖片。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>日本电影黄金时代：三种导演方法并存</title>
+      <link>https://his.tvcn.org/article/japanese-cinema-golden-age/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/japanese-cinema-golden-age/</guid>
+      <description>1950 年代日本电影的制片厂背景与代表导演方法：小津安二郎的家庭空间、黑泽明的动态叙事、沟口健二的调度，附比较表。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>好莱坞制片厂体系：不是导演一个人的电影</title>
+      <link>https://his.tvcn.org/article/hollywood-studio-system/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/hollywood-studio-system/</guid>
+      <description>1920s–1950s 好莱坞制片厂体系的组织方式：垂直整合、明星制、类型片与审查，以及 1948 年后的变化。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>新好莱坞：当旧片厂遇到青年观众</title>
+      <link>https://his.tvcn.org/article/new-hollywood/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/new-hollywood/</guid>
+      <description>1967–1980 年新好莱坞的兴起与收束：青年观众、作者导演、类型翻新与大片逻辑，附关键节点与误读。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>印度电影史：不是一个宝莱坞</title>
+      <link>https://his.tvcn.org/article/indian-cinema-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/indian-cinema-history/</guid>
+      <description>印度电影的多语言工业结构、歌舞传统、商业片与平行电影，以及 1913/1931 等关键节点，附常见误读。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>纪录片史：真实不是一种拍法</title>
+      <link>https://his.tvcn.org/article/documentary-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/documentary-history/</guid>
+      <description>纪录片从 1922 年《北方的纳努克》、1929 年格里尔逊到 1960 年代直接电影与真实电影的四段演变，附误区。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>香港电影：片厂、类型与城市身份</title>
+      <link>https://his.tvcn.org/article/hong-kong-cinema/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/hong-kong-cinema/</guid>
+      <description>从 1950 年代邵氏、电懋片厂到 1980 年代新浪潮与 1990 年代作者电影，看香港电影如何用类型回应城市变化。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>台湾新电影：把日常时间放回银幕</title>
+      <link>https://his.tvcn.org/article/taiwan-new-cinema/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/taiwan-new-cinema/</guid>
+      <description>1980 年代台湾新电影的起点、代表导演与方法：长镜头、自然光、非戏剧化叙事；附 1982/1983 节点与误读。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>第六代导演：独立制作与城市边缘</title>
+      <link>https://his.tvcn.org/article/china-sixth-generation/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/china-sixth-generation/</guid>
+      <description>1990 年代第六代导演的兴起背景、制作方式、主题与方法，以及“第六代”标签的边界；附 3 个时间节点。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>中国大片时代：票房、档期与电影工业</title>
+      <link>https://his.tvcn.org/article/china-blockbuster-era/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/china-blockbuster-era/</guid>
+      <description>2002 年后中国商业大片时代的形成：市场化、档期营销、合拍与工业化制作；区分票房成绩与电影质量。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>国产电视剧类型变迁：四十年四个阶段</title>
+      <link>https://his.tvcn.org/article/china-tv-drama-genres/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/china-tv-drama-genres/</guid>
+      <description>从 1980 年代《西游记》《渴望》到 2010 年代网剧，梳理国产电视剧类型、播出制度与观众结构的变化，附阶段对照表。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>中国广告与 MV：从电视广告歌到品牌微电影</title>
+      <link>https://his.tvcn.org/article/china-advertising-mv-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/china-advertising-mv-history/</guid>
+      <description>中国电视广告、广告歌与 MV 的简要史：1979 年起步、1980 年代广告歌、1990 年代卡拉 OK 与 MV、2000 年代品牌微电影，附证据边界。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>中国电影节展：从上海到平遥</title>
+      <link>https://his.tvcn.org/article/china-film-festivals/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/china-film-festivals/</guid>
+      <description>介绍上海国际电影节（1993）、FIRST 青年电影展（2006）、北京国际电影节（2011）与平遥国际电影展（2017）的定位与观察方法。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>迪士尼动画史：从短片到长片，再到 3D 转型</title>
+      <link>https://his.tvcn.org/article/disney-animation-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/disney-animation-history/</guid>
+      <description>迪士尼动画从 1928 年短片、1937 年首部手绘长片、歌舞结构到 1995 年皮克斯 3D 长片的四个转折，附制作流程与争议。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>日本动画史：有限动画、作者工作室与制作委员会</title>
+      <link>https://his.tvcn.org/article/japan-anime-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/japan-anime-history/</guid>
+      <description>日本动画从 1963 年电视有限动画、1979 年机器人题材、1984 年吉卜力到 1990 年代制作委员会的产业机制与争议。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>CGI 动画技术史：从像素实验到 3D 长片</title>
+      <link>https://his.tvcn.org/article/cgi-animation-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/cgi-animation-history/</guid>
+      <description>CGI 动画从 1980 年代短片实验、1995 年《玩具总动员》到建模/渲染/动作捕捉的技术管线与表演争议。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>实验动画史：当动画不只用来讲故事</title>
+      <link>https://his.tvcn.org/article/experimental-animation-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/experimental-animation-history/</guid>
+      <description>实验动画的几条主线：1920 年代抽象动画、东欧与捷克材料动画、英国/加拿大公共资助、数字时代的手工复兴，附制作方法表。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>VR 与沉浸式影像史：为什么它反复回来又反复受限</title>
+      <link>https://his.tvcn.org/article/vr-immersive-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/vr-immersive-history/</guid>
+      <description>从全景画、1960 年代 Sensorama 到 2010 年代 VR，梳理沉浸影像的硬件、叙事与限制（眩晕、时长、视角引导）。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>游戏引擎与虚拟制作：实时渲染如何进入片场</title>
+      <link>https://his.tvcn.org/article/game-engine-cinema/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/game-engine-cinema/</guid>
+      <description>游戏引擎从 previs、虚拟勘景到 LED 虚拟制片的路径，比较实时合成与绿幕，说明成本、表演与技术边界。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>短视频平台史：竖屏如何成为主流媒介</title>
+      <link>https://his.tvcn.org/article/short-video-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/short-video-history/</guid>
+      <description>从 2011–2013 年短视频应用到 Musical.ly、抖音/TikTok 的推荐流，梳理竖屏语法、创作者生态与平台争议。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>直播史：从秀场打赏到游戏、赛事与电商</title>
+      <link>https://his.tvcn.org/article/live-streaming-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/live-streaming-history/</guid>
+      <description>直播从 2000 年代秀场、2011 年 Twitch 游戏直播、2016 年电商直播到赛事与体育版权的演变，以及平台劳动与争议。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>动作捕捉与数字演员：技术如何变成表演方法</title>
+      <link>https://his.tvcn.org/article/motion-capture-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/motion-capture-history/</guid>
+      <description>动作捕捉从 1990 年代光学标记、2002 年咕噜、2009 年《阿凡达》到虚拟制片面部捕捉，梳理表演与技术、伦理与工会争议。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>电影放映与影院体验史：观众为什么还去电影院</title>
+      <link>https://his.tvcn.org/article/cinema-exhibition-history/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/cinema-exhibition-history/</guid>
+      <description>从 1905 年镍币影院、1950 年代宽银幕/立体声、1990 年代多厅到 2020 年流媒体冲击，分析影院体验的不可替代性与争议。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>合理使用、二创与影视解说边界：先判断，再发布</title>
+      <link>https://his.tvcn.org/article/fair-use-remix/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/fair-use-remix/</guid>
+      <description>给影视解说、混剪、拉片创作者的判断流程：区分中国合理使用与美国 fair use，检查引用目的、比例、替代市场与平台投诉风险。非法律意见。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>视频论文与混剪素材清单：哪些能用、怎么留证</title>
+      <link>https://his.tvcn.org/article/video-essay-copyright/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/video-essay-copyright/</guid>
+      <description>把视频论文常用素材分成影视片段、截图、新闻画面、音乐、字幕/表情包五类，给出授权渠道、引用标注与下架应对清单。非法律意见。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>广告法极限词与特殊行业广告：文案替代表</title>
+      <link>https://his.tvcn.org/article/ad-law-extremes/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/ad-law-extremes/</guid>
+      <description>品牌片、带货、医疗健康、金融、教育广告的常见踩线点：绝对化用语、虚假宣传、比较广告、代言与证言；给可替换写法与审稿清单。非法律意见。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>无人机空域与航拍合规：起飞前的四类检查</title>
+      <link>https://his.tvcn.org/article/drone-airspace/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/drone-airspace/</guid>
+      <description>航拍前要查什么：实名登记、空域与禁飞区、人群/机场/边境限制、夜间与超视距规则，以及隐私与商业拍摄许可。非法律意见。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>开源模型、权重与数据许可：别把“开源”当“随便商用”</title>
+      <link>https://his.tvcn.org/article/open-model-license/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/open-model-license/</guid>
+      <description>本地 AI 创作者怎么查模型许可：代码许可（MIT/Apache）不等于权重许可；输出物商用、训练数据来源、声音/肖像授权要分开判断。非法律意见。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
+    <item>
+      <title>未成年人出镜与校园拍摄：同意书不是万能免责</title>
+      <link>https://his.tvcn.org/article/minor-filming/</link>
+      <guid isPermaLink="true">https://his.tvcn.org/article/minor-filming/</guid>
+      <description>给学校、家庭、公益片与商业拍摄的未成年人出镜清单：监护人同意、学校授权、画面隐私、商业使用边界与发布平台限制。非法律意见。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+    </item>
   </channel>
 </rss>

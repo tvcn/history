@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FFF8E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0A16" media="(prefers-color-scheme: dark)">
+<title>Open Video Models: From Demos to Local GPUs · TVCN Image History</title>
+<meta name="description" content="A source-checked timeline of how open video generation moved from closed demos to 24GB local GPUs, and why open source does not automatically mean commercial use.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../../assets/apple-touch-icon.png">
+<link rel="manifest" href="../../../manifest.webmanifest">
+<link rel="canonical" href="https://his.tvcn.org/en/article/open-video-model-history/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Open Video Models: From Demos to Local GPUs · TVCN Image History">
+<meta property="og:description" content="A source-checked timeline of how open video generation moved from closed demos to 24GB local GPUs, and why open source does not automatically mean commercial use.">
+<meta property="og:url" content="https://his.tvcn.org/en/article/open-video-model-history/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Open Video Models: From Demos to Local GPUs","description":"A source-checked timeline of how open video generation moved from closed demos to 24GB local GPUs, and why open source does not automatically mean commercial use.","inLanguage":"en","mainEntityOfPage":"https://his.tvcn.org/en/article/open-video-model-history/","url":"https://his.tvcn.org/en/article/open-video-model-history/","dateModified":"2026-12-27","datePublished":"2026-12-27","author":{"@type":"Organization","name":"TVCN Research Desk"},"publisher":{"@type":"Organization","@id":"https://tvcn.org/#organization","name":"TVCN","url":"https://tvcn.org/"},"image":"https://his.tvcn.org/assets/og-cover.jpg"}</script>
+<link rel="stylesheet" href="../../../assets/tokens.css">
+<link rel="stylesheet" href="../../../assets/article.css">
+<link rel="stylesheet" href="../../../assets/reading.css">
+<link rel="stylesheet" href="../../../assets/v5.css">
+<script>(function(){try{var m=document.cookie.match(/(?:^|;\s*)tvcn_theme=(auto|light|dark)/);var t=m?m[1]:'auto';if(!m){try{t=localStorage.getItem('tvcn.theme')||'auto';}catch(e){}}var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;var ms=document.querySelectorAll('meta[name="theme-color"]');for(var i=0;i<ms.length;i++)ms[i].setAttribute('content',r==='dark'?'#0B0A16':'#FFF8E8');}catch(e){}})();</script>
+
+<link rel="alternate" type="application/rss+xml" title="TVCN RSS" href="https://his.tvcn.org/en/feed.xml">
+<link rel="alternate" type="application/atom+xml" title="TVCN Atom" href="https://his.tvcn.org/en/atom.xml">
+<link rel="alternate" type="application/feed+json" title="TVCN JSON Feed" href="https://his.tvcn.org/en/feed.json">
+</head>
+<body class="v5-page v5-standalone v5-site-his static-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="static-header v5-header">
+  <div class="v5-header-inner">
+    <a class="v5-brand" href="https://his.tvcn.org/en/" aria-label="Image History home">
+      <span class="v5-brand-badge" aria-hidden="true">🏛️</span>
+      <span class="v5-brand-text">Image History<small>TVCN · Video knowledge for everyone</small></span>
+    </a>
+    <nav class="v5-nav" aria-label="Site navigation"><a class="v5-nav-link" href="https://tvcn.org/en/"><span aria-hidden="true">☀</span>Home</a><a class="v5-nav-link" href="https://watch.tvcn.org/en/"><span aria-hidden="true">📺</span>Watch</a><a class="v5-nav-link" href="https://learn.tvcn.org/en/"><span aria-hidden="true">🎓</span>Learn</a><a class="v5-nav-link" href="https://ai.tvcn.org/en/"><span aria-hidden="true">🤖</span>AI Video</a><a class="v5-nav-link" href="https://his.tvcn.org/en/" aria-current="page"><span aria-hidden="true">🏛️</span>History</a><a class="v5-nav-link" href="https://res.tvcn.org/en/"><span aria-hidden="true">🧩</span>Resources</a></nav>
+    <div class="v5-actions">
+      <a class="v5-pill-btn search-btn" href="https://tvcn.org/en/search/" aria-label="Search"><span aria-hidden="true">🔍</span><span class="v5-pill-label">Search</span></a>
+      <a class="v5-pill-btn lang-btn" href="../../../article/open-video-model-history/" hreflang="zh-CN" lang="zh-CN" aria-label="切换到中文">中</a>
+      <button class="v5-pill-btn theme-toggle" type="button" data-theme-toggle aria-label="Toggle theme"><span class="v5-theme-icon" aria-hidden="true">🌙</span><span class="v5-pill-label">Theme</span></button>
+    </div>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="../../../en/section/history/">History of the Moving Image</a><span>/</span><span>Open Video Models: From Demos to Local GPUs</span></div>
+<div class="v5-lesson-bar" data-v5-lesson>
+  <a href="../../../en/section/history/">← 🏛️ History of the Moving Image</a>
+  <span class="v5-tag">Advanced</span>
+  <span class="v5-small v5-muted">~12 min read · History</span>
+  
+</div>
+<header class="article-hero"><p class="eyebrow">History of the Moving Image / History</p><h1>Open Video Models: From Demos to Local GPUs</h1><p class="article-deck">A source-checked timeline of how open video generation moved from closed demos to 24GB local GPUs, and why open source does not automatically mean commercial use.</p><div class="article-meta"><span class="v5-tag v5-ct" data-content-type="historical-analysis">Historical analysis</span><span>History · Advanced</span><span>TVCN Research Desk</span><span>Last verified 2026-12-27</span></div></header>
+<nav class="article-toc" aria-label="On this page" data-collapsed="false"><div class="toc-head"><span class="toc-label">On this page</span><div class="toc-tools" role="group" aria-label="Reading settings"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="Smaller text">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="Default text">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="Larger text">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">Collapse</button></div></div><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Five stages, 2022 to 2025</a></li><li><a href="#section-3">Why move to local</a></li><li><a href="#section-4">Failures and fixes</a></li><li><a href="#section-5">Checklist</a></li><li><a href="#section-6">Limits</a></li><li><a href="#section-7">References and further reading</a></li></ol></nav>
+<article class="article-body"><p>Open video generation did not appear on a single day. Three lines moved together: research papers turned video generation into a trainable engineering problem, open communities lowered the barrier with reproducible code, and model makers released billion-parameter weights under public licences between late 2024 and 2025. Keeping these lines apart makes marketing claims much easier to judge.</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure class="article-diagram" data-media-id="open-video-model-history-core-en" data-image-nature="editorial-illustration">
+<img src="../../../assets/notes/open-video-model-history-en.svg" width="1280" height="720" alt="Timeline of five stages in open video models: diffusion enters video in 2022, open weights in 2023, 10B-class releases in 2024, Wan 2.1 in early 2025, Wan 2.2 in mid 2025." loading="lazy" decoding="async">
+<figcaption>From diffusion models entering video in 2022 to Wan 2.2 shipping under Apache 2.0 in July 2025, each stage maps to a checkable paper, repository or official release. <span class="fig-nature">Editorial diagram, not a project photograph.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+<p><strong>Conclusion:</strong> Local video generation became practical because three things happened together — public diffusion methods (2022), open weights (2023), and large models released under permissive licences such as Apache 2.0 (2025). Choose a model by checking whether weights exist, which licence applies, and what VRAM and resolution the publisher states, before comparing quality.</p>
+<p><strong>When this applies:</strong> You want local or self-hosted short shots, storyboard previews or material variants on a limited budget, and you are willing to read repository notes and licence text.</p>
+<p><strong>When it does not:</strong> If you need broadcast-grade reliable delivery, deterministic frame control, or your organisation bans generative models, &quot;runs locally&quot; is not the same as &quot;safe to deliver&quot;.</p>
+<p><strong>Use it today</strong></p>
+<ul><li>Register each model with four fields: paper source, first release date, weight licence, and official VRAM figures. Update only that row when a model changes.</li><li>Read the official README and LICENSE before third-party reviews; reviews are reference, not licence evidence.</li><li>Run one 5-second sample with the smallest official variant or lowest resolution before upgrading.</li></ul>
+<h2 id="section-2">Five stages, 2022 to 2025</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Public material</th><th scope="col">What changed</th></tr>
+</thead>
+<tbody>
+<tr><td>2022-04</td><td>Video Diffusion Models</td><td>arXiv:2204.03458</td><td>Applied denoising diffusion to video and showed joint spatio-temporal training works</td></tr>
+<tr><td>2022-05</td><td>CogVideo</td><td>arXiv:2205.15868; GitHub THUDM/CogVideo</td><td>An early open text-to-video codebase and model</td></tr>
+<tr><td>2022-09 to 10</td><td>Make-A-Video, Imagen Video</td><td>arXiv:2209.14792, arXiv:2210.02303</td><td>Closed demos raised the quality ceiling without releasing weights</td></tr>
+<tr><td>2023-11</td><td>Stable Video Diffusion</td><td>arXiv:2311.15127</td><td>Image-to-video weights released, letting local users try it</td></tr>
+<tr><td>2024-02</td><td>Open-Sora</td><td>GitHub hpcaitech/Open-Sora</td><td>Reproduced training and inference in public code</td></tr>
+<tr><td>2024-08</td><td>CogVideoX</td><td>arXiv:2408.06072; GitHub THUDM/CogVideo</td><td>5B-class open model lowered the single-GPU barrier</td></tr>
+<tr><td>2024-11</td><td>LTX-Video</td><td>GitHub Lightricks/LTX-Video</td><td>Focused on faster generation for consumer GPUs</td></tr>
+<tr><td>2024-12-03</td><td>HunyuanVideo</td><td>arXiv:2412.03603; GitHub Tencent-Hunyuan/HunyuanVideo</td><td>13B open weights under a Tencent community licence, not a generic open-source licence</td></tr>
+<tr><td>2025-02-25</td><td>Wan 2.1</td><td>GitHub Wan-Video/Wan2.1</td><td>14B and 1.3B sizes under Apache 2.0; the 1.3B model is cited at 8.2GB VRAM for 480P</td></tr>
+<tr><td>2025-07-28</td><td>Wan 2.2</td><td>Alibaba Cloud Blog 602413</td><td>First open MoE video model: 27B total, 14B active, plus a 5B unified model, Apache 2.0</td></tr>
+</tbody>
+</table></div>
+<blockquote class="v5-quote"><p>Reading note: release dates follow the paper or official repository. Models receive small updates (2.1 to 2.2), so record the exact version rather than just &quot;Wan&quot;.</p></blockquote>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Licence type</th><th scope="col">Examples</th><th scope="col">What to check</th><th scope="col">Common mistake</th></tr>
+</thead>
+<tbody>
+<tr><td>Permissive licences such as Apache 2.0</td><td>Wan 2.1, Wan 2.2, Open-Sora</td><td>Keep copyright and licence notices; trademark and patent clauses</td><td>Assuming the platform owns your outputs, or that you own the base model</td></tr>
+<tr><td>Community licences with conditions</td><td>HunyuanVideo (Tencent community licence)</td><td>Regional limits, monthly-active-user thresholds, separate permission</td><td>Treating the word &quot;open&quot; as unconditional commercial permission</td></tr>
+<tr><td>Responsible-use licences</td><td>Some models using OpenRAIL-family terms</td><td>Use restrictions and downstream sharing obligations</td><td>Reading only the code licence and skipping the weight model card</td></tr>
+<tr><td>Research-only releases</td><td>Make-A-Video, Imagen Video and similar</td><td>Papers only, no downloadable weights</td><td>Mistaking a paper demo for a reproducible product</td></tr>
+</tbody>
+</table></div>
+<p><strong>Check order:</strong> repository LICENSE, then the weight repository (Hugging Face or ModelScope) model card, then the official FAQ and trademark terms, then platform rules. If any of the four is unclear, treat the model as not cleared for commercial use until confirmed.</p>
+<h2 id="section-3">Why move to local</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Motive</th><th scope="col">Benefit</th><th scope="col">Cost</th></tr>
+</thead>
+<tbody>
+<tr><td>Data stays on device</td><td>Client footage and unreleased scripts remain on local disks</td><td>You own environment, driver and security updates</td></tr>
+<tr><td>Predictable cost</td><td>After setup, cost is electricity and hardware depreciation</td><td>High upfront GPU purchase or rental</td></tr>
+<tr><td>Locked versions</td><td>Weights and inference code can be archived and reproduced</td><td>Old versions may lack fixes, so document them</td></tr>
+<tr><td>Composable workflow</td><td>Can be chained with editing, subtitle and voice scripts</td><td>No support desk; you read logs and issues yourself</td></tr>
+</tbody>
+</table></div>
+<p>A three-person content team needs 5-second preview shots at 720P or below and has one 24GB GPU. The selection table below uses official public figures only. It is a planning estimate, not a measured benchmark on this machine.</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Candidate</th><th scope="col">Official public figure</th><th scope="col">24GB judgement</th><th scope="col">Recommendation</th></tr>
+</thead>
+<tbody>
+<tr><td>Wan 2.1 1.3B</td><td>Official figure of about 8.2GB VRAM for 480P</td><td>Comfortable; run the full pipeline first</td><td>Use as the first test tier</td></tr>
+<tr><td>Wan 2.1 14B</td><td>Publisher states higher VRAM tiers, no 24GB conclusion given</td><td>Needs quantisation or offloading; slower</td><td>Try only after the 1.3B path works</td></tr>
+<tr><td>Wan 2.2 TI2V-5B</td><td>Runs on consumer GPUs per publisher; 720P at 24fps</td><td>Feasible with repository settings</td><td>Prefer when 720P is required</td></tr>
+<tr><td>Wan 2.2 A14B series</td><td>27B total, 14B active</td><td>Tight on 24GB</td><td>Read the official VRAM notes first</td></tr>
+</tbody>
+</table></div>
+<p><strong>How to log the job:</strong> &quot;5s 720P clip, 8 sampling steps, 3m20s including model load; 2 failures, both from prompts exceeding the token limit and being truncated.&quot; That record is far more useful than &quot;looks good&quot;.</p>
+<h2 id="section-4">Failures and fixes</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr><th scope="col">Symptom</th><th scope="col">Likely cause</th><th scope="col">Fix</th></tr>
+</thead>
+<tbody>
+<tr><td>CUDA error right after install</td><td>PyTorch version does not match the GPU driver</td><td>Reinstall following the official README version table instead of mixing old environments</td></tr>
+<tr><td>Out of memory</td><td>Resolution, frame count or precision exceeds the tier</td><td>Lower resolution or frames, use a quantised build or a smaller model</td></tr>
+<tr><td>Flicker or warped objects</td><td>Prompt truncated by the length limit, or steps too low</td><td>Shorten prompt to the official limit and raise steps</td></tr>
+<tr><td>Watermark overlay appears</td><td>Using weights with marking terms without the required attribution</td><td>Add attribution as required or switch to another model</td></tr>
+<tr><td>Commercial use blocked later</td><td>Only the code licence was read</td><td>Switch to an Apache 2.0 model or obtain written permission</td></tr>
+<tr><td>Results differ on every run</td><td>Seed and sampler were not fixed</td><td>Record seed, sampler and steps together for reproduction</td></tr>
+</tbody>
+</table></div>
+<h2 id="section-5">Checklist</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Model name, version and release date are in the register with a paper or repository reference.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Code licence and weight licence were checked separately, with links or snapshots saved.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Official VRAM, resolution and duration figures are copied into the record and marked whether they were measured locally.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>At least one sample ran locally on the smallest tier, with duration, failure count and cause logged.</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>Platform rules and AI labelling requirements were checked before commercial release.</span></label></li>
+</ul>
+<h2 id="section-6">Limits</h2>
+<ul>
+<li>This page is history and selection guidance, not legal advice; licences follow the repository and model card text.</li>
+<li>It does not rank image quality and does not promise any GPU will run any model; VRAM figures are publisher statements with sources.</li>
+<li>For output ownership, training-data disputes and labelling duties, read <a href="https://his.tvcn.org/en/article/ai-label-law/">AI labelling law and platform rules</a> and <a href="https://his.tvcn.org/en/article/ai-video-history/">a short history of AI video</a>.</li>
+</ul>
+<p>Checked 2026-12-27; next review 2027-06-25 (licence terms change often, so confirm against official repositories then).</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">About this page</p><span class="mono">2026-12-27</span></div><div class="article-credit-grid"><div><b>Author</b><p>TVCN Research Desk</p></div><div><b>Type</b><p>TVCN editorial content; public sources are used to check terminology, standards and method boundaries. Current terms on the source pages prevail.</p></div><div><b>Limits</b><p>Methods and parameters follow the source block and the page itself; re-test against the checklist when conditions change.</p></div></div></aside>
+<aside class="article-sources" data-source-kind="sourced">
+<div class="article-credit-head"><p class="eyebrow">Sources</p><span class="mono">Public sources & field check</span></div>
+<p class="source-types">This page separates field judgement from public sources; where no external source is cited it states experience limits only.</p>
+<h2 id="section-7">References and further reading</h2>
+<ul>
+<li><a href="https://arxiv.org/abs/2204.03458" target="_blank" rel="noopener">1. Ho et al., Video Diffusion Models, arXiv:2204.03458</a> — official public page</li>
+<li>Hong et al., CogVideo, arXiv:2205.15868, https://arxiv.org/abs/2205.15868 ; code https://github.com/THUDM/CogVideo</li>
+<li><a href="https://arxiv.org/abs/2311.15127" target="_blank" rel="noopener">3. Blattmann et al., Stable Video Diffusion, arXiv:2311.15127</a> — official public page</li>
+<li><a href="https://arxiv.org/abs/2408.06072" target="_blank" rel="noopener">4. Yang et al., CogVideoX, arXiv:2408.06072</a> — official public page</li>
+<li>Kong et al., HunyuanVideo, arXiv:2412.03603, https://arxiv.org/abs/2412.03603 ; repository https://github.com/Tencent-Hunyuan/HunyuanVideo</li>
+<li><a href="https://github.com/Wan-Video/Wan2.1" target="_blank" rel="noopener">6. Wan-Video, Wan2.1 official repository (Apache 2.0)</a> — official public page</li>
+<li><a href="https://www.alibabacloud.com/blog/602413" target="_blank" rel="noopener">7. Alibaba Cloud, Alibaba Releases Wan2.2, 2025-07-29</a> — official public page</li>
+<li><a href="https://github.com/Lightricks/LTX-Video" target="_blank" rel="noopener">8. Lightricks, LTX-Video official repository</a> — official public page</li>
+<li><a href="https://github.com/hpcaitech/Open-Sora" target="_blank" rel="noopener">9. hpcaitech, Open-Sora official repository</a> — official public page</li>
+</ul>
+</aside>
+
+<div class="related"><a href="../../../en/article/ai-video-history/">AI Video Prehistory: From Automatic Processing to Traceable Generation</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg> <a href="../../../en/article/generative-vfx/">Generative Post: Where AI Helps Restoration, Compositing and Remakes</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div>
+<nav class="article-pager" aria-label="Previous and next">
+    <a href="../../../en/article/china-cinema-market-reform/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <button type="button" class="copy-link" data-copy-cite>Copy citation</button>
+    <a class="report-link" href="https://github.com/tvcn/visual-media-history/issues" rel="noopener" target="_blank">Report an issue</a>
+    <a href="../../../en/article/generative-vfx/">Next →</a>
+  </nav>
+</main>
+<footer class="static-footer v5-footer">
+  <div class="v5-footer-grid">
+    <div>
+      <div class="v5-footer-brand"><span class="v5-brand-badge" aria-hidden="true">🏛️</span><span>Image History · TVCN</span></div>
+      <p class="v5-small v5-muted" style="margin:0 0 10px;line-height:1.65">One friendly place to watch, learn, make and understand video.</p>
+      <p class="v5-small v5-muted" style="margin:0">Xiaoguang guides you from watching to making and understanding.</p>
+    </div>
+    <div><h3>Sites</h3><ul><li><a href="https://tvcn.org/en/">Home</a></li><li><a href="https://watch.tvcn.org/en/">Watch</a></li><li><a href="https://learn.tvcn.org/en/">Learn</a></li><li><a href="https://ai.tvcn.org/en/">AI Video</a></li><li><a href="https://his.tvcn.org/en/">History</a></li><li><a href="https://res.tvcn.org/en/">Resources</a></li></ul></div>
+    <div><h3>Learn & Tools</h3><ul>
+      <li><a href="https://learn.tvcn.org/en/articles/">All lessons</a></li>
+      <li><a href="https://learn.tvcn.org/en/paths/">Learning paths</a></li>
+      <li><a href="https://learn.tvcn.org/en/section/tools/">Tools & templates</a></li>
+      <li><a href="https://ai.tvcn.org/en/">AI video library</a></li>
+    </ul></div>
+    <div><h3>About & Help</h3><ul>
+      <li><a href="https://tvcn.org/en/about/">About & standards</a></li>
+      <li><a href="https://tvcn.org/en/search/">Site search</a></li>
+      <li><a href="https://tvcn.org/en/photos/">Real photo library & licences</a></li>
+      <li><a href="https://tvcn.org/en/image-credits/">Legacy image credits</a></li>
+      <li><a href="https://github.com/tvcn/visual-media-history/issues" target="_blank" rel="noopener">Feedback</a></li>
+    </ul></div>
+  </div>
+  <div class="v5-footer-repos">
+    <strong>Open content repos</strong>
+    <a href="https://github.com/tvcn/video-production-course" target="_blank" rel="noopener">🎓 Course (Learn + AI Video)</a>
+    <a href="https://github.com/tvcn/visual-media-history" target="_blank" rel="noopener">🏛️ Visual media history</a>
+    <a href="https://github.com/tvcn/free-video-resources" target="_blank" rel="noopener">🧩 Free video resources & data</a>
+    <span class="v5-small v5-muted">Read, cite and contribute on GitHub without opening the site.</span>
+  </div>
+  <div class="v5-footer-note">
+    <span>Content & catalogs CC BY-SA 4.0 (three open repos) · site code MIT · live & drama links point to official sources</span>
+    <span>Updated 2026-12-17 · TVCN V5</span>
+  </div>
+</footer>
+<nav class="static-tabbar v5-tabbar" aria-label="Bottom navigation"><a class="v5-tab" href="https://tvcn.org/en/" aria-label="Home"><b aria-hidden="true">☀</b><span>Home</span></a><a class="v5-tab" href="https://watch.tvcn.org/en/" aria-label="Watch"><b aria-hidden="true">📺</b><span>Watch</span></a><a class="v5-tab" href="https://learn.tvcn.org/en/" aria-label="Learn"><b aria-hidden="true">🎓</b><span>Learn</span></a><a class="v5-tab" href="https://ai.tvcn.org/en/" aria-label="AI Video"><b aria-hidden="true">🤖</b><span>AI Video</span></a><a class="v5-tab is-active" href="https://his.tvcn.org/en/" aria-current="page" aria-label="History"><b aria-hidden="true">🏛️</b><span>History</span></a><a class="v5-tab" href="https://res.tvcn.org/en/" aria-label="Resources"><b aria-hidden="true">🧩</b><span>Resources</span></a></nav>
+<script src="../../../assets/v5.js" defer></script>
+<button class="back-to-top" type="button" data-back-to-top aria-label="Back to top">↑</button>
+<script src="../../../assets/static-ui.en.js" defer></script>
+<script src="../../../assets/calculators.js" defer></script>
+</body>
+</html>

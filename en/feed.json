@@ -704,6 +704,265 @@
       "title": "Market reform in Chinese cinema, 1993–2002: four walls come down",
       "summary": "From the 1993 No. 3 document ending centralised distribution and the 1994 revenue-sharing imports to the 1997 single-film licence and the 2002 cinema-chain rollout: how distribution, exhibition, imports and production access were rebuilt in sequence.",
       "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/open-video-model-history/",
+      "url": "https://his.tvcn.org/en/article/open-video-model-history/",
+      "title": "Open Video Models: From Demos to Local GPUs",
+      "summary": "A source-checked timeline of how open video generation moved from closed demos to 24GB local GPUs, and why open source does not automatically mean commercial use.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/generative-vfx/",
+      "url": "https://his.tvcn.org/en/article/generative-vfx/",
+      "title": "Generative Post: Where AI Helps Restoration, Compositing and Remakes",
+      "summary": "From AI-assisted backgrounds in The Dog & the Boy to the 2024 intertitle row, what generative methods can do in post, where they should stop, and how crews keep records.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/china-short-film/",
+      "url": "https://his.tvcn.org/en/article/china-short-film/",
+      "title": "Chinese Short Film: From Film-School Exercises to Festivals and Viral Web Hits",
+      "summary": "Three parallel lines of short film in China: film-school exercises, festival competitions and web shorts, from campus screenings to FIRST (2006), Old Boys (2010) and a 2017 project window at Pingyao.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/china-microdrama/",
+      "url": "https://his.tvcn.org/en/article/china-microdrama/",
+      "title": "Chinese Micro-Drama: From Ad-Funded Mini-Programs to a 100-Billion-Yuan Market",
+      "summary": "Micro-drama went from wild growth to tiered review in four years: filing before release from 1 June 2024, a RMB 50.44bn market in 2024, over RMB 100bn in 2025, plus title review and ad-spend disputes.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/china-dubbing/",
+      "url": "https://his.tvcn.org/en/article/china-dubbing/",
+      "title": "Dubbing in China: From Translation Groups to AI Voices",
+      "summary": "From a 1949 translation group and the 1957 Shanghai dubbing studio to the golden age of the 1970s and 80s, subtitled originals and AI voices, and the craft rules that still hold.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/surround-sound-tech/",
+      "url": "https://his.tvcn.org/en/article/surround-sound-tech/",
+      "title": "Cinema Multichannel and Immersive Sound: From Dolby Stereo to Atmos and ITU Standards",
+      "summary": "Cinema sound moved from mono to object audio: Dolby Stereo in 1975, 70mm magnetic 5.1 in 1979, Dolby Digital in 1992, Dolby Atmos in 2012 and ITU-R BS.2051, changing production and acceptance each time.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/french-new-wave/",
+      "url": "https://his.tvcn.org/en/article/french-new-wave/",
+      "title": "French New Wave: from critics to location shoots",
+      "summary": "The origins, methods and limits of the French New Wave, 1958–1964—location shooting, handheld cameras, jump cuts and auteur theory in four nodes.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/italian-neorealism/",
+      "url": "https://his.tvcn.org/en/article/italian-neorealism/",
+      "title": "Italian Neorealism: ordinary lives filmed among ruins",
+      "summary": "Key works, location methods and industrial limits of Italian Neorealism, 1945–1952, explaining why it is more than a realist filter.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/german-expressionism/",
+      "url": "https://his.tvcn.org/en/article/german-expressionism/",
+      "title": "German Expressionist cinema: painting psychology into the set",
+      "summary": "Key works, visual methods and context of German Expressionism, 1920–1927, and how it shaped noir and horror.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/japanese-cinema-golden-age/",
+      "url": "https://his.tvcn.org/en/article/japanese-cinema-golden-age/",
+      "title": "Japanese cinema golden age: three directing methods side by side",
+      "summary": "Studio-era context and three 1950s methods—Ozu’s domestic space, Kurosawa’s dynamic action, Mizoguchi’s staging—with a comparison table.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/hollywood-studio-system/",
+      "url": "https://his.tvcn.org/en/article/hollywood-studio-system/",
+      "title": "Hollywood studio system: not a director’s cinema alone",
+      "summary": "How the studio system organised production, stars, genres and censorship from the 1920s to the 1950s, and what changed after 1948.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/new-hollywood/",
+      "url": "https://his.tvcn.org/en/article/new-hollywood/",
+      "title": "New Hollywood: when old studios met youth audiences",
+      "summary": "The rise and absorption of New Hollywood, 1967–1980—youth audiences, auteurs, genre reinvention and the blockbuster turn—with key nodes and myths.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/indian-cinema-history/",
+      "url": "https://his.tvcn.org/en/article/indian-cinema-history/",
+      "title": "Indian cinema history: not one Bollywood",
+      "summary": "India’s multilingual film industries, song-dance tradition, commercial and parallel cinema, and key nodes in 1913 and 1931, with common misreadings.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/documentary-history/",
+      "url": "https://his.tvcn.org/en/article/documentary-history/",
+      "title": "Documentary history: truth is not one method",
+      "summary": "Four phases from Nanook of the North (1922) and Grierson (1929) to direct cinema and plural forms, with common myths.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/hong-kong-cinema/",
+      "url": "https://his.tvcn.org/en/article/hong-kong-cinema/",
+      "title": "Hong Kong cinema: studios, genres and urban identity",
+      "summary": "From Shaw and Cathay studios in the 1950s to the 1980s New Wave and 1990s auteurs, showing how genre films responded to a changing city.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/taiwan-new-cinema/",
+      "url": "https://his.tvcn.org/en/article/taiwan-new-cinema/",
+      "title": "Taiwan New Cinema: returning everyday time to the screen",
+      "summary": "Origins, directors and methods of 1980s Taiwan New Cinema—long takes, natural light, de-dramatised narrative—with 1982 and 1983 nodes and common myths.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/china-sixth-generation/",
+      "url": "https://his.tvcn.org/en/article/china-sixth-generation/",
+      "title": "Sixth Generation directors: independent production and urban margins",
+      "summary": "Background, production methods, themes and limits of the 1990s Sixth Generation label, with three time nodes.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/china-blockbuster-era/",
+      "url": "https://his.tvcn.org/en/article/china-blockbuster-era/",
+      "title": "Chinese blockbuster era: market, release slots and industry",
+      "summary": "How the commercial blockbuster era formed after 2002 through market reform, release-slot marketing, co-production and industrialisation—and how to separate box office from quality.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/china-tv-drama-genres/",
+      "url": "https://his.tvcn.org/en/article/china-tv-drama-genres/",
+      "title": "Chinese TV drama genres: four decades, four phases",
+      "summary": "TV drama types, broadcast systems and audiences from 1980s classics and studio drama to 2010s web drama, with a phase table.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/china-advertising-mv-history/",
+      "url": "https://his.tvcn.org/en/article/china-advertising-mv-history/",
+      "title": "Chinese advertising and MV: from TV jingles to brand films",
+      "summary": "A brief history of Chinese TV advertising, ad songs and music video—from 1979 and 1980s jingles to 1990s karaoke and 2000s brand short films.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/china-film-festivals/",
+      "url": "https://his.tvcn.org/en/article/china-film-festivals/",
+      "title": "Film festivals in China: from Shanghai to Pingyao",
+      "summary": "An introduction to the Shanghai International Film Festival (1993), FIRST (2006), Beijing International Film Festival (2011) and Pingyao (2017), and how to read them.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/disney-animation-history/",
+      "url": "https://his.tvcn.org/en/article/disney-animation-history/",
+      "title": "Disney animation history: from shorts to features and the 3D turn",
+      "summary": "Four turns in Disney animation—1928 shorts, the 1937 first hand-drawn feature, song-driven structure and Pixar’s 1995 3D feature—with workflow and debates.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/japan-anime-history/",
+      "url": "https://his.tvcn.org/en/article/japan-anime-history/",
+      "title": "Japanese anime history: limited TV animation, auteur studios and committees",
+      "summary": "How Japanese anime combined 1963 TV limited animation, 1979 robot shows, 1984 Ghibli and 1990s production committees, with industry debates.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/cgi-animation-history/",
+      "url": "https://his.tvcn.org/en/article/cgi-animation-history/",
+      "title": "CGI animation history: from pixel tests to 3D feature pipeline",
+      "summary": "How CGI animation moved from 1980s short experiments to Toy Story (1995), then modelling, rendering and performance capture—with pipeline and performance debates.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/experimental-animation-history/",
+      "url": "https://his.tvcn.org/en/article/experimental-animation-history/",
+      "title": "Experimental animation history: materials, abstraction and craft",
+      "summary": "Main lines of experimental animation—1920s abstraction, Czech and East European material animation, UK/Canada public funding and digital craft—with a method table.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/vr-immersive-history/",
+      "url": "https://his.tvcn.org/en/article/vr-immersive-history/",
+      "title": "VR and immersive media history: why it returns and keeps hitting limits",
+      "summary": "From panoramas and 1960s Sensorama to 2010s VR, covering hardware, narrative constraints and issues such as nausea, duration and gaze guidance.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/game-engine-cinema/",
+      "url": "https://his.tvcn.org/en/article/game-engine-cinema/",
+      "title": "Game engines and virtual production: how real-time rendering reached set",
+      "summary": "The path from previs and virtual scouting to LED virtual production, comparing real-time compositing with green screen and its cost, performance and limits.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/short-video-history/",
+      "url": "https://his.tvcn.org/en/article/short-video-history/",
+      "title": "Short-video platform history: how vertical video became mainstream",
+      "summary": "From early 2010s short-video apps and Vine to Musical.ly and Douyin/TikTok recommendation feeds, covering vertical grammar, creator economy and platform debates.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/live-streaming-history/",
+      "url": "https://his.tvcn.org/en/article/live-streaming-history/",
+      "title": "Live streaming history: from show tipping to games, sport and commerce",
+      "summary": "How live streaming moved from 2000s show rooms and Twitch in 2011 to e-commerce live after 2016 and licensed sport in the 2020s, with labour and rights debates.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/motion-capture-history/",
+      "url": "https://his.tvcn.org/en/article/motion-capture-history/",
+      "title": "Motion capture and digital performers: when technique became acting method",
+      "summary": "From 1990s optical markers and Gollum in 2002 to Avatar (2009) and virtual-stage facial capture, covering performance, data rights and union debates.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/cinema-exhibition-history/",
+      "url": "https://his.tvcn.org/en/article/cinema-exhibition-history/",
+      "title": "Cinema exhibition history: why audiences still go out to the movies",
+      "summary": "From nickelodeons around 1905 and 1950s widescreen/sound to 1990s multiplexes and the 2020 streaming shock, analysing what remains irreplaceable about cinema.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/fair-use-remix/",
+      "url": "https://his.tvcn.org/en/article/fair-use-remix/",
+      "title": "Fair use, remix and film commentary: judge before you publish",
+      "summary": "A decision flow for commentary, mashups and video essays: separating Chinese fair use and US fair use, checking purpose, amount, market substitution and platform risk. Not legal advice.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/video-essay-copyright/",
+      "url": "https://his.tvcn.org/en/article/video-essay-copyright/",
+      "title": "Video essay and mashup asset checklist: what to use and how to document it",
+      "summary": "Five asset types—film clips, stills, news footage, music, subtitles/memes—with permission routes, citation and takedown response. Not legal advice.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/ad-law-extremes/",
+      "url": "https://his.tvcn.org/en/article/ad-law-extremes/",
+      "title": "Advertising compliance: absolute claims and regulated sectors",
+      "summary": "Common risk points in brand films, live commerce, health, finance and education ads—absolute claims, false claims, comparisons, endorsements—with replacement copy and a review checklist. Not legal advice.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/drone-airspace/",
+      "url": "https://his.tvcn.org/en/article/drone-airspace/",
+      "title": "Drone airspace and aerial filming compliance: four checks before takeoff",
+      "summary": "What to check before an aerial shoot: registration, airspace and no-fly zones, crowds/airports/borders, night and beyond-visual-line-of-sight rules, plus privacy and permits. Not legal advice.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/open-model-license/",
+      "url": "https://his.tvcn.org/en/article/open-model-license/",
+      "title": "Open model, weights and data licences: “open” does not mean free commercial use",
+      "summary": "How local AI creators should check model licences: code licences such as MIT/Apache are not weight licences; commercial outputs, training data and voice/portrait rights are separate. Not legal advice.",
+      "date_published": "2026-12-18T00:00:00+08:00"
+    },
+    {
+      "id": "https://his.tvcn.org/en/article/minor-filming/",
+      "url": "https://his.tvcn.org/en/article/minor-filming/",
+      "title": "Filming minors and schools: consent is not blanket immunity",
+      "summary": "A checklist for schools, families, PSA and commercial shoots: guardian consent, school approval, image privacy, commercial boundaries and platform limits. Not legal advice.",
+      "date_published": "2026-12-18T00:00:00+08:00"
     }
   ]
 }
